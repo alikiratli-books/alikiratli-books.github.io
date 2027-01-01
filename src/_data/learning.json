@@ -5,14 +5,14 @@
     "tr": "Çalışma Kitapları"
   },
   "heading": {
-    "de": "Lernen mit Ole",
-    "en": "Learning with Ole",
-    "tr": "Ole ile öğren"
+    "de": "AK Books",
+    "en": "AK Books",
+    "tr": "AK Books"
   },
   "intro": {
-    "de": "Mit der Eule Ole lernen Kinder Schritt für Schritt: Regeln mit Beispielen, viele Übungen und alle Lösungen zum Selbstkontrollieren. Ein Klick aufs Cover führt direkt zu Amazon.",
-    "en": "With Ole the owl, children learn step by step: rules with examples, lots of exercises and all answers for self-checking. The workbooks are written in German for German schools. Click a cover to go straight to Amazon.",
-    "tr": "Baykuş Ole ile çocuklar adım adım öğreniyor: örnekli kurallar, bol alıştırma ve kendini kontrol etmek için tüm cevaplar. Kitaplar Alman okulları için Almanca yazıldı. Kapağa tıklayınca doğrudan Amazon'a gidersin."
+    "de": "Lernbücher von Ali Kıratlı – für Schulkinder und für Erwachsene, die Deutsch lernen.",
+    "en": "Workbooks by Ali Kıratlı – for schoolchildren and for adults learning German.",
+    "tr": "Ali Kıratlı'nın çalışma kitapları – okul çağındaki çocuklar ve Almanca öğrenen yetişkinler için."
   },
   "publisher": {
     "logo": "ak-books-logo.webp",
@@ -26,6 +26,18 @@
       "de": "Alle meine Bücher bei Amazon ›",
       "en": "All my books on Amazon ›",
       "tr": "Amazon'daki tüm kitaplarım ›"
+    }
+  },
+  "ole": {
+    "heading": {
+      "de": "Lernen mit Ole",
+      "en": "Learning with Ole",
+      "tr": "Ole ile öğren"
+    },
+    "intro": {
+      "de": "Mit der Eule Ole lernen Kinder Schritt für Schritt: Regeln mit Beispielen, viele Übungen und alle Lösungen zum Selbstkontrollieren. Ein Klick aufs Cover führt direkt zu Amazon.",
+      "en": "With Ole the owl, children learn step by step: rules with examples, lots of exercises and all answers for self-checking. The workbooks are written in German for German schools. Click a cover to go straight to Amazon.",
+      "tr": "Baykuş Ole ile çocuklar adım adım öğreniyor: örnekli kurallar, bol alıştırma ve kendini kontrol etmek için tüm cevaplar. Kitaplar Alman okulları için Almanca yazıldı. Kapağa tıklayınca doğrudan Amazon'a gidersin."
     }
   },
   "series": [
@@ -267,5 +279,87 @@
         }
       ]
     }
-  ]
+  ],
+  "language": {
+    "heading": {
+      "de": "Deutsch lernen – Sprachbücher",
+      "en": "Learning German – language books",
+      "tr": "Almanca öğren – dil kitapları"
+    },
+    "intro": {
+      "de": "Für Erwachsene, die in Deutschland leben und Deutsch lernen: Prüfungsvorbereitung, Grammatik und Lesegeschichten. Alle Bücher sind ganz auf Deutsch geschrieben.",
+      "en": "For adults who live in Germany and are learning German: exam preparation, grammar and graded stories. All books are written entirely in German.",
+      "tr": "Almanya'da yaşayıp Almanca öğrenen yetişkinler için: sınava hazırlık, dilbilgisi ve seviyeli hikâyeler. Kitapların tamamı Almanca yazıldı."
+    },
+    "books": [
+      {
+        "key": "deutsch-c1",
+        "title": "Deutsch C1 – Prüfungstraining",
+        "cover": "deutsch-c1.webp",
+        "url": null,
+        "subtitle": {
+          "de": "Passend zum Goethe-Zertifikat C1",
+          "en": "Suited to the Goethe-Zertifikat C1",
+          "tr": "Goethe-Zertifikat C1'e uygun"
+        },
+        "text": {
+          "de": "Kompaktwissen mit Übungen zu Grammatik, Redemitteln, Konnektoren und Wortschatz, Strategien für jedes Modul, vier vollständige Übungstests mit allen Hörtexten als MP3, Lösungen, Transkripte und Mustertexte.",
+          "en": "Compact knowledge with exercises on grammar, useful phrases, connectors and vocabulary, strategies for every module, four complete practice tests with all audio as MP3, answers, transcripts and model texts.",
+          "tr": "Dilbilgisi, kalıp ifadeler, bağlaçlar ve kelime bilgisi üzerine alıştırmalı özet bilgi, her modül için stratejiler, bütün dinleme metinleri MP3 olarak dört tam deneme sınavı, cevaplar, transkriptler ve örnek metinler."
+        },
+        "badge": {
+          "de": "Bald bei Amazon",
+          "en": "Coming soon to Amazon",
+          "tr": "Yakında Amazon'da"
+        }
+      },
+      {
+        "key": "satz-fuer-satz",
+        "title": "Satz für Satz",
+        "cover": null,
+        "url": null,
+        "subtitle": {
+          "de": "Deutsche Grammatik verstehen und üben · B1–C1",
+          "en": "Understanding and practising German grammar · B1–C1",
+          "tr": "Almanca dilbilgisini anla ve çalış · B1–C1"
+        },
+        "text": {
+          "de": "Jede Regel in einer kurzen Tabelle mit Beispielen, danach Übungen vom Einsetzen bis zum freien Schreiben – mit Lösungsschlüssel im Buch, zum Selbstlernen und für den Kurs.",
+          "en": "Every rule in a short table with examples, followed by exercises from gap-filling to free writing – with the answer key in the book, for self-study and for courses.",
+          "tr": "Her kural örnekli kısa bir tabloda, ardından boşluk doldurmadan serbest yazmaya uzanan alıştırmalar; cevap anahtarı kitabın içinde. Tek başına çalışmaya da kursa da uygun."
+        },
+        "badge": {
+          "de": "In Arbeit",
+          "en": "In progress",
+          "tr": "Yazılıyor"
+        }
+      },
+      {
+        "key": "lesegeschichten",
+        "title": null,
+        "cover": null,
+        "url": null,
+        "titleL": {
+          "de": "Lesegeschichten",
+          "en": "Graded stories",
+          "tr": "Okuma hikâyeleri"
+        },
+        "subtitle": {
+          "de": "Deutsch lesen, Niveau für Niveau",
+          "en": "Reading German, level by level",
+          "tr": "Seviye seviye Almanca okuma"
+        },
+        "text": {
+          "de": "Kurze Geschichten für jedes Sprachniveau – mit den Figuren, die in „Satz für Satz“ zu Hause sind.",
+          "en": "Short stories for every language level – featuring the characters who live in “Satz für Satz”.",
+          "tr": "Her dil seviyesi için kısa hikâyeler – kahramanları „Satz für Satz“taki karakterler."
+        },
+        "badge": {
+          "de": "Demnächst",
+          "en": "Coming soon",
+          "tr": "Yakında"
+        }
+      }
+    ]
+  }
 }

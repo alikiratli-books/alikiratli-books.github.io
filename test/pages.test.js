@@ -146,3 +146,18 @@ test('roman kartlarında "Mehr zum Buch" yok, yerine sayfa dilinde 15 sayfalık 
     for (let i = 1; i <= 15; i++) assert.ok(fs.existsSync(`_site/assets/img/preview/klutert-schweigt-${lang === 'tr' ? 'de' : lang}/${i}.webp`));
   }
 });
+
+test('Lernbücher: AK Books ana başlık (h1), altında Lernen mit Ole, sonra Almanca dil kitapları', () => {
+  const pages = { de: ['_site/lernbuecher/index.html', 'Lernen mit Ole', 'Deutsch lernen'], en: ['_site/en/learning-books/index.html', 'Learning with Ole', 'Learning German'], tr: ['_site/tr/egitim-kitaplari/index.html', 'Ole ile öğren', 'Almanca öğren'] };
+  for (const [lang, [f, ole, sprach]] of Object.entries(pages)) {
+    const h = read(f);
+    assert.match(h, /<h1[^>]*>AK Books<\/h1>/, f);
+    const iOle = h.indexOf(`<h2>${ole}</h2>`), iSprach = h.search(new RegExp(`<h2>${sprach}[^<]*</h2>`));
+    assert.ok(h.indexOf('<h1') < iOle && iOle > 0 && iOle < iSprach, `${lang} sıralama ${iOle} ${iSprach}`);
+    const sec = h.slice(iSprach);
+    assert.match(sec, /<img src="\/assets\/img\/books\/deutsch-c1\.webp"/);
+    assert.match(sec, /Deutsch C1 – Prüfungstraining/);
+    assert.match(sec, /Satz für Satz/);
+    assert.doesNotMatch(sec, /amzn|amazon\.de\/dp/, `${lang}: henüz link yok`);
+  }
+});

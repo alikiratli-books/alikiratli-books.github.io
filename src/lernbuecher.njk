@@ -22,6 +22,10 @@ eleventyComputed:
       <div><strong>AK Books</strong><span>{{ learning.publisher.text | t(lang) }}</span></div>
       <span class="btn btn-dark">{{ learning.publisher.button | t(lang) }}</span>
     </a>
+    <div class="group-head reveal">
+      <h2>{{ learning.ole.heading | t(lang) }}</h2>
+      <p>{{ learning.ole.intro | t(lang) }}</p>
+    </div>
     {%- for s in learning.series %}
     <div class="series reveal">
       <div class="series-head">
@@ -45,5 +49,28 @@ eleventyComputed:
       </div>
     </div>
     {%- endfor %}
+    <div class="group-head reveal" id="sprachbuecher">
+      <h2>{{ learning.language.heading | t(lang) }}</h2>
+      <p>{{ learning.language.intro | t(lang) }}</p>
+    </div>
+    <div class="lang-books">
+      {%- for b in learning.language.books %}
+      {%- set bt = b.title or (b.titleL | t(lang)) %}
+      <article class="lang-book reveal">
+        {%- if b.cover %}
+        {%- if b.url %}<a href="{{ b.url }}" target="_blank" rel="noopener">{% endif %}<img src="/assets/img/books/{{ b.cover }}" alt="{{ bt }} – Cover" loading="lazy">{% if b.url %}</a>{% endif %}
+        {%- else %}
+        <div class="lang-book-ph" aria-hidden="true"><span>{{ bt }}</span></div>
+        {%- endif %}
+        <div>
+          <span class="badge {{ 'badge-live' if b.url else 'badge-soon' }}">{{ b.badge | t(lang) }}</span>
+          <h3>{{ bt }}</h3>
+          <span class="genre">{{ b.subtitle | t(lang) }}</span>
+          <p>{{ b.text | t(lang) }}</p>
+          {%- if b.url %}<a class="btn btn-primary" href="{{ b.url }}" target="_blank" rel="noopener">Amazon ›</a>{% endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
   </div>
 </section>
