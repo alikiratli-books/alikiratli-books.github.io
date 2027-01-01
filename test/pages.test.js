@@ -85,3 +85,9 @@ test('Lernbücher: 10 önizleme butonu ve AK Books kartı', () => {
   assert.equal((html.match(/class="peek"/g) || []).length, 10);
   assert.match(html, /publisher-card/);
 });
+
+test('yayımlanan baskılar listesinde sonda virgül yok', () => {
+  for (const f of ['_site/fuer-verlage/index.html', '_site/en/publishers/index.html', '_site/tr/yayinevleri/index.html']) {
+    assert.doesNotMatch(read(f), /,\s*<\/li>/, f);
+  }
+});

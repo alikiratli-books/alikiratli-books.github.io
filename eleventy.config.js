@@ -14,6 +14,8 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter('t', (value, lang) => t(value, lang));
   eleventyConfig.addFilter('localePath', (lang, key) => localePath(lang, key, i18n.slugs, site.defaultLang));
+  // [[edition, url], ...] for editions that have a buy link
+  eleventyConfig.addFilter('availableEditions', (buy) => Object.entries(buy || {}).filter(([, url]) => url));
   eleventyConfig.addGlobalData('year', () => new Date().getFullYear());
 
   return {

@@ -19,3 +19,9 @@ test('ev/yasal adres yalnız Impressum sayfasında', () => {
 test('IT projeleri yazar sitesinde yok', () => {
   for (const f of allHtml('_site')) for (const re of itTerms) assert.doesNotMatch(read(f), re, `${f}: ${re}`);
 });
+
+test('IT kitap kapakları yazar sitesinin dosyalarında yok', () => {
+  const fs = require('node:fs');
+  const files = fs.readdirSync(require('node:path').join(__dirname, '..', '_site', 'assets', 'img', 'books'));
+  assert.deepEqual(files.filter((f) => /^(pp-|denkwerk)/.test(f)), []);
+});
