@@ -122,3 +122,11 @@ test('İngilizce baskı Amazon linkleri: Perchtennacht, Gold des Rheins, Unter d
     }
   }
 });
+
+test('English mit Ole 5 ve 6 Amazon linkleri Lernbücher sayfasında', () => {
+  for (const f of ['_site/lernbuecher/index.html', '_site/en/learning-books/index.html', '_site/tr/egitim-kitaplari/index.html']) {
+    const h = read(f);
+    assert.match(h, /href="https:\/\/amzn\.eu\/d\/0ezgNViU"[^>]*><img src="\/assets\/img\/books\/english-5\.webp"/, f);
+    assert.match(h, /href="https:\/\/amzn\.eu\/d\/02aJF2bF"[^>]*><img src="\/assets\/img\/books\/english-6\.webp"/, f);
+  }
+});
