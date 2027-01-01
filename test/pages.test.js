@@ -113,3 +113,12 @@ test('Teufelsbund 2. cilt (Die Lüge des Teufels) Amazon linki üç dilde ve yay
     assert.match(read(f), /href="https:\/\/amzn\.eu\/d\/076SJWUW"[^>]*>[^<]*Die Lüge des Teufels/, f);
   }
 });
+
+test('İngilizce baskı Amazon linkleri: Perchtennacht, Gold des Rheins, Unter dem Rauschen', () => {
+  const links = { perchtennacht: '09pH8knp', 'gold-des-rheins': '05p2GCF6', 'unter-dem-rauschen': '02sncOLr' };
+  for (const [slug, code] of Object.entries(links)) {
+    for (const f of [`_site/romane/${slug}/index.html`, `_site/en/novels/${slug}/index.html`, `_site/tr/romanlar/${slug}/index.html`]) {
+      assert.match(read(f), new RegExp(`href="https://amzn\\.eu/d/${code}"`), f);
+    }
+  }
+});
