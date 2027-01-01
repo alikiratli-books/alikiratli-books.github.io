@@ -80,10 +80,10 @@ test('Impressum Wuppertal adresini içerir', () => {
   assert.match(read('_site/impressum.html'), /42289 Wuppertal/);
 });
 
-test('Lernbücher: 10 önizleme butonu ve AK Books kartı', () => {
+test('Lernbücher: 10 önizleme butonu ve AK Books başlığı', () => {
   const html = read('_site/lernbuecher/index.html');
   assert.equal((html.match(/class="peek"/g) || []).length, 10);
-  assert.match(html, /publisher-card/);
+  assert.match(html, /class="ak-head/);
 });
 
 test('yayımlanan baskılar listesinde sonda virgül yok', () => {
@@ -159,5 +159,16 @@ test('Lernbücher: AK Books ana başlık (h1), altında Lernen mit Ole, sonra Al
     assert.match(sec, /Deutsch C1 – Prüfungstraining/);
     assert.match(sec, /Satz für Satz/);
     assert.doesNotMatch(sec, /amzn|amazon\.de\/dp/, `${lang}: henüz link yok`);
+  }
+});
+
+test('Lernbücher: tek AK Books başlığı; logo solda, "tüm kitaplarım" butonu başlığın yanında', () => {
+  for (const f of ['_site/lernbuecher/index.html', '_site/en/learning-books/index.html', '_site/tr/egitim-kitaplari/index.html']) {
+    const h = read(f);
+    assert.doesNotMatch(h, /publisher-card/, f);
+    assert.doesNotMatch(h, /<strong>AK Books<\/strong>/, f);
+    const head = h.match(/<div class="ak-head[\s\S]*?<\/div>\s*<\/div>|<header class="ak-head[\s\S]*?<\/header>/);
+    assert.ok(head, f);
+    assert.match(head[0], /<img src="\/assets\/img\/books\/ak-books-logo\.webp"[\s\S]*<h1>AK Books<\/h1>[\s\S]*href="https:\/\/www\.amazon\.de\/stores\/author\/B0HNXRCQNM\/allbooks"/, f);
   }
 });

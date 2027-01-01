@@ -12,16 +12,15 @@ eleventyComputed:
 ---
 <section id="lernbuecher" class="alt">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="kicker">{{ learning.kicker | t(lang) }}</span>
-      <h1>{{ learning.heading | t(lang) }}</h1>
-      <p>{{ learning.intro | t(lang) }}</p>
-    </div>
-    <a class="publisher-card reveal" href="{{ learning.publisher.url }}" target="_blank" rel="noopener">
-      <img src="/assets/img/books/{{ learning.publisher.logo }}" alt="AK Books – Ali Kıratlı" width="320" height="320" loading="lazy">
-      <div><strong>AK Books</strong><span>{{ learning.publisher.text | t(lang) }}</span></div>
-      <span class="btn btn-dark">{{ learning.publisher.button | t(lang) }}</span>
-    </a>
+    <header class="ak-head reveal">
+      <img src="/assets/img/books/{{ learning.publisher.logo }}" alt="AK Books – Ali Kıratlı" width="320" height="320">
+      <div class="ak-head-text">
+        <span class="kicker">{{ learning.kicker | t(lang) }}</span>
+        <h1>{{ learning.heading | t(lang) }}</h1>
+        <p>{{ learning.intro | t(lang) }}</p>
+      </div>
+      <a class="btn btn-dark" href="{{ learning.publisher.url }}" target="_blank" rel="noopener">{{ learning.publisher.button | t(lang) }}</a>
+    </header>
     <div class="group-head reveal">
       <h2>{{ learning.ole.heading | t(lang) }}</h2>
       <p>{{ learning.ole.intro | t(lang) }}</p>
