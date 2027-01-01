@@ -125,6 +125,11 @@
       "de": "Deutsch · Englisch („Galaxy Wars“) · Türkisch („Galaksi Savaşları“)",
       "en": "English · German (“Galaxienkriege”) · Turkish (“Galaksi Savaşları”)",
       "tr": "Türkçe · Almanca („Galaxienkriege“) · İngilizce („Galaxy Wars“)"
+    },
+    "previews": {
+      "de": "galaxienkriege-de",
+      "en": "galaxienkriege-en",
+      "tr": "galaxienkriege-tr"
     }
   },
   {
@@ -195,6 +200,11 @@
       "de": "Deutsch & Englisch bei Amazon als Taschenbuch und Kindle-E-Book; alle drei Sprachen als E-Book bei Google Play Bücher.",
       "en": "English & German on Amazon as paperback and Kindle e-book; all three languages as e-books on Google Play Books.",
       "tr": "Almancası ve İngilizcesi Amazon’da karton kapak ve Kindle e-kitap olarak; üç dilde de Google Play Kitaplar’da e-kitap olarak."
+    },
+    "previews": {
+      "de": "die-letzte-stunde-de",
+      "en": "die-letzte-stunde-en",
+      "tr": "die-letzte-stunde-tr"
     }
   },
   {
@@ -253,6 +263,11 @@
       "de": "bald",
       "en": "soon",
       "tr": "yakında"
+    },
+    "previews": {
+      "de": "das-wildherz-rudel-de",
+      "en": "das-wildherz-rudel-en",
+      "tr": "das-wildherz-rudel-tr"
     }
   },
   {
@@ -307,6 +322,11 @@
     "buy": {
       "de": "https://amzn.eu/d/0aCsvl3Z",
       "en": "https://amzn.eu/d/05p2GCF6"
+    },
+    "previews": {
+      "de": "gold-des-rheins-de",
+      "en": "gold-des-rheins-en",
+      "tr": "gold-des-rheins-tr"
     }
   },
   {
@@ -379,7 +399,12 @@
         },
         "url": "https://amzn.eu/d/076SJWUW"
       }
-    ]
+    ],
+    "previews": {
+      "de": "der-teufelsbund-de",
+      "en": "der-teufelsbund-en",
+      "tr": "der-teufelsbund-tr"
+    }
   },
   {
     "slug": "unter-dem-rauschen",
@@ -433,6 +458,11 @@
     "buy": {
       "de": "https://amzn.eu/d/0iKdVplt",
       "en": "https://amzn.eu/d/02sncOLr"
+    },
+    "previews": {
+      "de": "unter-dem-rauschen-de",
+      "en": "unter-dem-rauschen-en",
+      "tr": "unter-dem-rauschen-tr"
     }
   },
   {
@@ -485,6 +515,11 @@
     "buy": {
       "de": "https://amzn.eu/d/0bLNt0Hs",
       "en": "https://amzn.eu/d/09pH8knp"
+    },
+    "previews": {
+      "de": "perchtennacht-de",
+      "en": "perchtennacht-en",
+      "tr": "perchtennacht-tr"
     }
   }
 ]

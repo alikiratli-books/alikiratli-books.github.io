@@ -1,7 +1,6 @@
 {#- Expects: n (novel), lang, detail (bool: render on the detail page) -#}
 {%- set cover = n.covers[lang] or n.covers.de -%}
 {%- set vols = n.volumes[lang] if (n.volumes and n.volumes[lang]) else [] -%}
-{%- set detailUrl = (lang | localePath('novels')) ~ n.slug ~ '/' -%}
 <article class="novel{% if detail %} novel-detail{% endif %} reveal" id="{{ n.slug }}">
   <img src="/assets/img/books/{{ cover }}" alt="{{ n.title | t(lang) }} – Cover" loading="lazy">
   <div>
@@ -9,7 +8,7 @@
     {%- if detail %}
     <h1 class="novel-title">{{ n.title | t(lang) }}</h1>
     {%- else %}
-    <h3 style="margin-top:.7rem"><a href="{{ detailUrl }}">{{ n.title | t(lang) }}</a></h3>
+    <h3 style="margin-top:.7rem">{{ n.title | t(lang) }}</h3>
     {%- endif %}
     <span class="genre">{{ n.genre | t(lang) }}</span>
     <p>{{ n.blurb | t(lang) }}</p>
@@ -51,8 +50,9 @@
       {%- if n.posters and n.posters[lang] %}
       <button class="btn btn-poster" type="button" data-lightbox="/assets/img/books/{{ n.posters[lang] }}" data-alt="{{ n.title | t(lang) }}">{{ i18n.card.poster | t(lang) }}</button>
       {%- endif %}
-      {%- if not detail %}
-      <a class="btn btn-ghost-dark" href="{{ detailUrl }}">{{ i18n.card.details | t(lang) }}</a>
+      {%- if n.previews and (n.previews[lang] or n.previews.de) %}
+      {%- set buyUrl = (n.buy[lang] or n.buy.de) if n.buy else '' %}
+      <button class="peek-novel btn btn-ghost-dark" type="button" data-book="{{ n.previews[lang] or n.previews.de }}" data-pages="15" data-title="{{ n.title | t(lang) }}" data-buy="{{ buyUrl or '' }}">{{ i18n.card.lookInside | t(lang) }}</button>
       {%- endif %}
     </div>
   </div>

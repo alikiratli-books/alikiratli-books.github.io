@@ -33,23 +33,24 @@ lb.addEventListener('click', () => lb.classList.remove('open'));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
 
 // Blick ins Buch (Leseprobe: nur Ansicht, kein Download)
-const peeks = document.querySelectorAll('.peek');
+const peeks = document.querySelectorAll('.peek, .peek-novel');
 if (peeks.length) {
   const lang = document.documentElement.lang;
   const T = { de: ['Leseprobe', 'Seite', 'Bei Amazon kaufen', 'Ausgewählte Seiten · nur zur Ansicht', 'Schließen', 'Zurück', 'Weiter'],
               en: ['Sample pages', 'Page', 'Buy on Amazon', 'Selected pages · view only', 'Close', 'Previous', 'Next'],
               tr: ['Örnek sayfalar', 'Sayfa', "Amazon'da satın al", 'Seçilmiş sayfalar · yalnızca görüntüleme', 'Kapat', 'Geri', 'İleri'] }[lang] || [];
   const base = '/';
-  const N = 6;
+  let N = 6;
   const r = document.createElement('div');
   r.className = 'reader'; r.setAttribute('role', 'dialog'); r.setAttribute('aria-modal', 'true');
   r.innerHTML = `<div class="reader-top"><div><strong></strong><span></span></div><button class="reader-close" aria-label="${T[4]}">×</button></div>
     <div class="reader-stage"><button class="reader-nav reader-prev" aria-label="${T[5]}">‹</button><img alt="" draggable="false"><button class="reader-nav reader-next" aria-label="${T[6]}">›</button></div>
-    <div class="reader-bot"><small>${T[3]}</small><div class="reader-dots">${'<i></i>'.repeat(N)}</div><a class="btn btn-primary" target="_blank" rel="noopener">${T[2]}</a></div>`;
+    <div class="reader-bot"><small>${T[3]}</small><div class="reader-dots"></div><a class="btn btn-primary" target="_blank" rel="noopener">${T[2]}</a></div>`;
   document.body.appendChild(r);
   const img = r.querySelector('img'), title = r.querySelector('strong'), count = r.querySelector('.reader-top span'),
         prev = r.querySelector('.reader-prev'), next = r.querySelector('.reader-next'), buy = r.querySelector('.reader-bot a'),
-        dots = r.querySelectorAll('.reader-dots i');
+        dotsBox = r.querySelector('.reader-dots');
+  let dots = [];
   let book = '', i = 1, opener = null;
   const show = () => {
     img.src = `${base}assets/img/preview/${book}/${i}.webp`;
@@ -61,7 +62,10 @@ if (peeks.length) {
   };
   const close = () => { r.classList.remove('open'); document.body.style.overflow = ''; opener && opener.focus(); };
   peeks.forEach(b => b.addEventListener('click', () => {
-    book = b.dataset.book; title.textContent = b.dataset.title; buy.href = b.dataset.buy; i = 1; opener = b;
+    book = b.dataset.book; title.textContent = b.dataset.title; i = 1; opener = b;
+    N = +b.dataset.pages || 6;
+    dotsBox.innerHTML = '<i></i>'.repeat(N); dots = dotsBox.querySelectorAll('i');
+    buy.style.display = b.dataset.buy ? '' : 'none'; if (b.dataset.buy) buy.href = b.dataset.buy;
     show(); r.classList.add('open'); document.body.style.overflow = 'hidden'; r.querySelector('.reader-close').focus();
   }));
   prev.addEventListener('click', () => { if (i > 1) { i--; show(); } });

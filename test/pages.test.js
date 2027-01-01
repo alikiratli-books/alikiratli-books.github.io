@@ -130,3 +130,18 @@ test('English mit Ole 5 ve 6 Amazon linkleri Lernbücher sayfasında', () => {
     assert.match(h, /href="https:\/\/amzn\.eu\/d\/02aJF2bF"[^>]*><img src="\/assets\/img\/books\/english-6\.webp"/, f);
   }
 });
+
+test('roman kartlarında "Mehr zum Buch" yok, yerine sayfa dilinde 15 sayfalık "Blick ins Buch" var', () => {
+  const fs = require('node:fs');
+  const pages = { de: '_site/romane/index.html', en: '_site/en/novels/index.html', tr: '_site/tr/romanlar/index.html' };
+  const withPreview = ['galaxienkriege', 'die-letzte-stunde', 'das-wildherz-rudel', 'gold-des-rheins', 'der-teufelsbund', 'unter-dem-rauschen', 'perchtennacht'];
+  for (const [lang, f] of Object.entries(pages)) {
+    const h = read(f);
+    assert.doesNotMatch(h, /Mehr zum Buch|More about the book|Kitap hakkında ›/, f);
+    for (const slug of withPreview) {
+      assert.match(h, new RegExp(`class="peek[^"]*"[^>]*data-book="${slug}-${lang}"[^>]*data-pages="15"`), `${lang} ${slug}`);
+      for (let i = 1; i <= 15; i++) assert.ok(fs.existsSync(`_site/assets/img/preview/${slug}-${lang}/${i}.webp`), `${slug}-${lang}/${i}`);
+    }
+    assert.doesNotMatch(h, /data-book="klutert-schweigt/, f);
+  }
+});
