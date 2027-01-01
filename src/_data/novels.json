@@ -368,7 +368,17 @@
     },
     "buy": {
       "de": "https://amzn.eu/d/09rphaXO"
-    }
+    },
+    "buyMore": [
+      {
+        "label": {
+          "de": "Band 2 – Die Lüge des Teufels (Deutsch)",
+          "en": "Volume 2 – Die Lüge des Teufels (German)",
+          "tr": "2. cilt – Die Lüge des Teufels (Almanca)"
+        },
+        "url": "https://amzn.eu/d/076SJWUW"
+      }
+    ]
   },
   {
     "slug": "unter-dem-rauschen",

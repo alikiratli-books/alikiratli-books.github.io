@@ -32,6 +32,9 @@
       <span class="btn btn-disabled" aria-disabled="true">{{ i18n.card.editions[ed] | t(lang) }} · {{ n.soonLabel | t(lang) }}</span>
       {%- endif %}
       {%- endfor %}
+      {%- for b in n.buyMore %}
+      <a class="btn btn-primary" href="{{ b.url }}" target="_blank" rel="noopener">{{ b.label | t(lang) }} ›</a>
+      {%- endfor %}
     </div>
     {%- endif %}
     {%- if n.play %}

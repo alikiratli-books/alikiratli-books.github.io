@@ -107,3 +107,9 @@ test('Google Play linkleri sayfanın dilinde açılır (hl=sayfa dili)', () => {
 test('yayınevleri sayfası Türkçe baskıyı Google Play ile listeler', () => {
   assert.match(read('_site/fuer-verlage/index.html'), /id=51EzEgAAQBAJ&(amp;)?hl=de"[^>]*>Türkisch/);
 });
+
+test('Teufelsbund 2. cilt (Die Lüge des Teufels) Amazon linki üç dilde ve yayınevleri sayfasında', () => {
+  for (const f of ['_site/romane/der-teufelsbund/index.html', '_site/en/novels/der-teufelsbund/index.html', '_site/tr/romanlar/der-teufelsbund/index.html', '_site/fuer-verlage/index.html']) {
+    assert.match(read(f), /href="https:\/\/amzn\.eu\/d\/076SJWUW"[^>]*>[^<]*Die Lüge des Teufels/, f);
+  }
+});
