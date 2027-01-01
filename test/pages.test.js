@@ -48,9 +48,9 @@ test('undefined veya [object Object] metni yok', () => {
 });
 
 test('satın alma linki olmayan dilde devre dışı buton', () => {
-  const html = read('_site/tr/romanlar/die-letzte-stunde/index.html');
+  const html = read('_site/tr/romanlar/das-wildherz-rudel/index.html');
   assert.match(html, /btn-disabled/);
-  assert.match(html, /href="https:\/\/amzn\.eu\/d\/0h6Zt6lA"/);
+  assert.match(html, /href="https:\/\/amzn\.eu\/d\/0eJ7m1HS"/);
 });
 
 test('18+ roman yaş notu taşır, diğerleri taşımaz', () => {
@@ -90,4 +90,20 @@ test('yayımlanan baskılar listesinde sonda virgül yok', () => {
   for (const f of ['_site/fuer-verlage/index.html', '_site/en/publishers/index.html', '_site/tr/yayinevleri/index.html']) {
     assert.doesNotMatch(read(f), /,\s*<\/li>/, f);
   }
+});
+
+test('Google Play linkleri sayfanın dilinde açılır (hl=sayfa dili)', () => {
+  const ids = { de: 'oVIzEgAAQBAJ', en: 'GVMzEgAAQBAJ', tr: '51EzEgAAQBAJ' };
+  const pages = { de: '_site/romane/die-letzte-stunde/index.html', en: '_site/en/novels/die-letzte-stunde/index.html', tr: '_site/tr/romanlar/die-letzte-stunde/index.html' };
+  for (const [lang, f] of Object.entries(pages)) {
+    const html = read(f);
+    for (const id of Object.values(ids)) {
+      assert.match(html, new RegExp(`href="https://play\\.google\\.com/store/books/details\\?id=${id}&(amp;)?hl=${lang}"`), `${lang} ${id}`);
+    }
+    assert.doesNotMatch(html, /btn-disabled/, f);
+  }
+});
+
+test('yayınevleri sayfası Türkçe baskıyı Google Play ile listeler', () => {
+  assert.match(read('_site/fuer-verlage/index.html'), /id=51EzEgAAQBAJ&(amp;)?hl=de"[^>]*>Türkisch/);
 });

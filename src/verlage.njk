@@ -36,7 +36,7 @@ eleventyComputed:
     <ul class="editions">
       {%- for n in novels %}{% if n.buy %}
       <li><a href="{{ lang | localePath('novels') }}{{ n.slug }}/">{{ n.title | t(lang) }}</a> – {{ n.genre | t(lang) }}:
-        {% for e in n.buy | availableEditions %}<a href="{{ e[1] }}" target="_blank" rel="noopener">{{ i18n.card.editions[e[0]] | t(lang) }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+        {% for e in n.buy | availableEditions %}<a href="{{ e[1] }}" target="_blank" rel="noopener">{{ i18n.card.editions[e[0]] | t(lang) }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if n.play %} · {{ i18n.card.googlePlay | t(lang) }}: {% for ed, url in n.play %}<a href="{{ url }}&hl={{ lang }}" target="_blank" rel="noopener">{{ i18n.card.editions[ed] | t(lang) }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
       </li>
       {%- endif %}{% endfor %}
     </ul>

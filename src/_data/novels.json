@@ -181,15 +181,20 @@
       "en": "https://amzn.eu/d/0iDlxr0o",
       "tr": null
     },
+    "play": {
+      "de": "https://play.google.com/store/books/details?id=oVIzEgAAQBAJ",
+      "en": "https://play.google.com/store/books/details?id=GVMzEgAAQBAJ",
+      "tr": "https://play.google.com/store/books/details?id=51EzEgAAQBAJ"
+    },
     "soonLabel": {
       "de": "bald bei Google Play Bücher",
       "en": "soon on Google Play Books",
       "tr": "yakında Google Play Kitaplar’da"
     },
     "buyNote": {
-      "de": "Deutsch & Englisch bei Amazon als Taschenbuch und Kindle-E-Book.",
-      "en": "English & German on Amazon as paperback and Kindle e-book.",
-      "tr": "Almancası ve İngilizcesi Amazon’da karton kapak ve Kindle e-kitap olarak."
+      "de": "Deutsch & Englisch bei Amazon als Taschenbuch und Kindle-E-Book; alle drei Sprachen als E-Book bei Google Play Bücher.",
+      "en": "English & German on Amazon as paperback and Kindle e-book; all three languages as e-books on Google Play Books.",
+      "tr": "Almancası ve İngilizcesi Amazon’da karton kapak ve Kindle e-kitap olarak; üç dilde de Google Play Kitaplar’da e-kitap olarak."
     }
   },
   {

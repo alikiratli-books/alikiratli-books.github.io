@@ -28,11 +28,20 @@
       {%- for ed, url in n.buy %}
       {%- if url %}
       <a class="btn btn-primary" href="{{ url }}" target="_blank" rel="noopener">{{ i18n.card.editions[ed] | t(lang) }} ›</a>
-      {%- else %}
+      {%- elif not (n.play and n.play[ed]) %}
       <span class="btn btn-disabled" aria-disabled="true">{{ i18n.card.editions[ed] | t(lang) }} · {{ n.soonLabel | t(lang) }}</span>
       {%- endif %}
       {%- endfor %}
     </div>
+    {%- endif %}
+    {%- if n.play %}
+    <div class="buy-links" aria-label="{{ i18n.card.googlePlay | t(lang) }}">
+      {%- for ed, url in n.play %}
+      <a class="btn btn-primary" href="{{ url }}&hl={{ lang }}" target="_blank" rel="noopener">{{ i18n.card.editions[ed] | t(lang) }} · {{ i18n.card.googlePlay | t(lang) }} ›</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- if n.buy %}
     {%- if n.buyNote %}<span class="buy-note">{{ n.buyNote | t(lang) }}</span>{% endif %}
     {%- endif %}
     <div class="buy-links">

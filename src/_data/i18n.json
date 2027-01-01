@@ -218,6 +218,11 @@
       "de": "BALD",
       "en": "SOON",
       "tr": "YAKINDA"
+    },
+    "googlePlay": {
+      "de": "Google Play Bücher",
+      "en": "Google Play Books",
+      "tr": "Google Play Kitaplar"
     }
   },
   "about": {
