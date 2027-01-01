@@ -1,0 +1,472 @@
+[
+  {
+    "slug": "klutert-schweigt",
+    "title": {
+      "de": "Klutert schweigt",
+      "en": "The Silent Mountain",
+      "tr": "Klutert Susuyor"
+    },
+    "genre": {
+      "de": "Krimi-Reihe in 5 Bänden",
+      "en": "Crime series · 5 volumes",
+      "tr": "Polisiye · 5 ciltlik seri"
+    },
+    "audience": {
+      "de": "Leserinnen und Leser von Regionalkrimis und Serienkrimis",
+      "en": "Readers of regional and series crime fiction",
+      "tr": "Bölgesel ve seri polisiye okurları"
+    },
+    "blurb": {
+      "de": "In der Kluterthöhle wird ein Geologe tot aufgefunden. Für Hauptkommissar Henry Kessler wird der Fall persönlich: 1989 verschwand seine Schwester Miriam spurlos in derselben Höhle. Jeder Band löst einen neuen Mord – und bringt ihn der Wahrheit über Miriam ein Stück näher.",
+      "en": "A geologist is found dead in the Klutert cave. For Chief Inspector Henry Kessler the case is personal: in 1989 his sister Miriam vanished without a trace in the same cave. Each volume solves a new murder – and brings him one step closer to the truth about Miriam.",
+      "tr": "Kluterthöhle mağarasında bir jeolog ölü bulunur. Başkomiser Henry Kessler için dava kişiseldir: 1989'da ablası Miriam aynı mağarada iz bırakmadan kaybolmuştur. Her cilt yeni bir cinayeti çözer ve onu Miriam hakkındaki gerçeğe bir adım daha yaklaştırır."
+    },
+    "status": "edit",
+    "badge": {
+      "de": "Im Lektorat",
+      "en": "In editing",
+      "tr": "Editörlükte"
+    },
+    "age18": false,
+    "covers": {
+      "de": "klutert-1.webp",
+      "en": "klutert-1.webp",
+      "tr": "klutert-1.webp"
+    },
+    "volumes": {
+      "de": [
+        "klutert-2.webp",
+        "klutert-3.webp",
+        "klutert-4.webp",
+        "klutert-5.webp"
+      ],
+      "en": [
+        "klutert-2.webp",
+        "klutert-3.webp",
+        "klutert-4.webp",
+        "klutert-5.webp"
+      ],
+      "tr": [
+        "klutert-2.webp",
+        "klutert-3.webp",
+        "klutert-4.webp",
+        "klutert-5.webp"
+      ]
+    },
+    "posters": {
+      "de": "klutert-poster-de.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („The Silent Mountain“) · Türkisch („Klutert Susuyor“)",
+      "en": "English · German (“Klutert schweigt”) · Turkish (“Klutert Susuyor”)",
+      "tr": "Türkçe · Almanca („Klutert schweigt“) · İngilizce („The Silent Mountain“)"
+    }
+  },
+  {
+    "slug": "galaxienkriege",
+    "title": {
+      "de": "Galaxienkriege",
+      "en": "Galaxy Wars",
+      "tr": "Galaksi Savaşları"
+    },
+    "genre": {
+      "de": "Science-Fiction-Saga · 5 Bände",
+      "en": "Science-fiction saga · 5 volumes",
+      "tr": "Bilimkurgu destanı · 5 cilt"
+    },
+    "audience": {
+      "de": "Fans epischer Science-Fiction und Space Opera",
+      "en": "Fans of epic science fiction and space opera",
+      "tr": "Destansı bilimkurgu ve uzay operası sevenler"
+    },
+    "blurb": {
+      "de": "Im Jahr 2175 hält ein brüchiger Vertrag seit 34 Jahren den Frieden zwischen fünf Großmächten. Ihre Galaxien sind durch uralte Brückentore verbunden – bis ein Tor einen Kreuzer verschluckt und sich schließt. Ein Epos über Freundschaft, Verrat und Hoffnung.",
+      "en": "In the year 2175 a fragile treaty has kept the peace between five great powers for 34 years. Their galaxies are linked by ancient bridge gates – until one gate swallows a cruiser and closes. An epic of friendship, betrayal and hope.",
+      "tr": "Yıl 2175. Kırılgan bir antlaşma 34 yıldır beş büyük güç arasındaki barışı koruyor. Galaksileri kadim Köprü Kapıları birbirine bağlıyor, ta ki bir kapı bir kruvazörü yutup kapanana kadar. Dostluk, ihanet ve umut üzerine bir destan."
+    },
+    "status": "edit",
+    "badge": {
+      "de": "Im Lektorat",
+      "en": "In editing",
+      "tr": "Editörlükte"
+    },
+    "age18": false,
+    "covers": {
+      "de": "galaxie-1-de.webp",
+      "en": "galaxie-1-en.webp",
+      "tr": "galaxie-1-tr.webp"
+    },
+    "volumes": {
+      "de": [
+        "galaxie-2-de.webp",
+        "galaxie-3-de.webp",
+        "galaxie-4-de.webp",
+        "galaxie-5-de.webp"
+      ],
+      "en": [
+        "galaxie-2-en.webp",
+        "galaxie-3-en.webp",
+        "galaxie-4-en.webp",
+        "galaxie-5-en.webp"
+      ],
+      "tr": [
+        "galaxie-2-tr.webp",
+        "galaxie-3-tr.webp",
+        "galaxie-4-tr.webp",
+        "galaxie-5-tr.webp"
+      ]
+    },
+    "posters": {
+      "de": "galaxie-poster-de.webp",
+      "en": "galaxie-poster-en.webp",
+      "tr": "galaxie-poster-tr.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („Galaxy Wars“) · Türkisch („Galaksi Savaşları“)",
+      "en": "English · German (“Galaxienkriege”) · Turkish (“Galaksi Savaşları”)",
+      "tr": "Türkçe · Almanca („Galaxienkriege“) · İngilizce („Galaxy Wars“)"
+    }
+  },
+  {
+    "slug": "die-letzte-stunde",
+    "title": {
+      "de": "Die letzte Stunde",
+      "en": "The Last Lesson",
+      "tr": "Son Ders"
+    },
+    "genre": {
+      "de": "Historischer Liebesroman · Gallipoli 1915",
+      "en": "Historical love story · Gallipoli 1915",
+      "tr": "Tarihî aşk romanı · Çanakkale 1915"
+    },
+    "audience": {
+      "de": "Leserinnen und Leser historischer Liebesromane",
+      "en": "Readers of historical romance",
+      "tr": "Tarihî aşk romanı okurları"
+    },
+    "blurb": {
+      "de": "Frühjahr 1915, ein Dorf auf der Halbinsel Gallipoli: Die junge Lehrerin Münevver aus Istanbul und der Lübecker Oberleutnant Konrad Albers verständigen sich erst auf Französisch, dann mit Händen und Herzen. Eine Liebe über Sprachen und Kulturen hinweg – mitten im Krieg.",
+      "en": "Spring 1915, a village on the Gallipoli peninsula: Münevver, a young teacher from Istanbul, and Konrad Albers, a German first lieutenant from Lübeck, first talk in French – then with hands and hearts. A love across languages and cultures, in the middle of a war.",
+      "tr": "1915 baharı, Gelibolu Yarımadası'nda bir köy: İstanbul'dan gelen genç muallime Münevver ile Lübeckli Alman üsteğmen Konrad Albers önce Fransızca, sonra elleriyle ve kalpleriyle anlaşırlar. Savaşın ortasında, dillerin ve kültürlerin ötesinde bir aşk."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": false,
+    "covers": {
+      "de": "letzte-stunde.webp",
+      "en": "letzte-stunde-en.webp",
+      "tr": "letzte-stunde-tr.webp"
+    },
+    "volumes": {
+      "de": [],
+      "en": [],
+      "tr": []
+    },
+    "posters": {
+      "de": "letzte-stunde-poster-de.webp",
+      "en": "letzte-stunde-poster-en.webp",
+      "tr": "letzte-stunde-poster-tr.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („The Last Lesson“) · Türkisch („Son Ders“)",
+      "en": "English · German (“Die letzte Stunde”) · Turkish (“Son Ders”)",
+      "tr": "Türkçe · Almanca („Die letzte Stunde“) · İngilizce („The Last Lesson“)"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/0h6Zt6lA",
+      "en": "https://amzn.eu/d/0iDlxr0o",
+      "tr": null
+    },
+    "soonLabel": {
+      "de": "bald bei Google Play Bücher",
+      "en": "soon on Google Play Books",
+      "tr": "yakında Google Play Kitaplar’da"
+    },
+    "buyNote": {
+      "de": "Deutsch & Englisch bei Amazon als Taschenbuch und Kindle-E-Book.",
+      "en": "English & German on Amazon as paperback and Kindle e-book.",
+      "tr": "Almancası ve İngilizcesi Amazon’da karton kapak ve Kindle e-kitap olarak."
+    }
+  },
+  {
+    "slug": "das-wildherz-rudel",
+    "title": {
+      "de": "Das Wildherz-Rudel",
+      "en": "The Wildheart Pack",
+      "tr": "Vahşi Yürek Ekibi"
+    },
+    "genre": {
+      "de": "Kinderbuch-Abenteuer · ab 8 Jahren",
+      "en": "Children’s adventure · ages 8+",
+      "tr": "Çocuk macera kitabı · 8 yaş ve üzeri"
+    },
+    "audience": {
+      "de": "Kinder ab 8 Jahren",
+      "en": "Children aged 8 and up",
+      "tr": "8 yaş ve üzeri çocuklar"
+    },
+    "blurb": {
+      "de": "Zehn Freunde, ein Rudel, ein Herz: Ein Team aus Roboter-Tieren schützt die Natur vor finsteren Gegnern – und lernt, dass niemand allein gewinnt. Band 1: „Das Geheimnis des Grünen Kerns“.",
+      "en": "Ten friends, one pack, one heart: a team of robot animals protects nature from dark enemies – and learns that nobody wins alone. Volume 1: “The Secret of the Green Core”.",
+      "tr": "On arkadaş, bir ekip, tek yürek: Robot hayvanlardan oluşan bir ekip doğayı karanlık düşmanlara karşı korur ve kimsenin tek başına kazanamayacağını öğrenir. 1. cilt: „Yeşil Çekirdeğin Sırrı“."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": false,
+    "covers": {
+      "de": "wildherz.webp",
+      "en": "wildherz.webp",
+      "tr": "wildherz.webp"
+    },
+    "volumes": {
+      "de": [],
+      "en": [],
+      "tr": []
+    },
+    "posters": {
+      "de": "wildherz-poster-de.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („The Wildheart Pack“) · Türkisch",
+      "en": "English · German (“Das Wildherz-Rudel”) · Turkish",
+      "tr": "Türkçe · Almanca („Das Wildherz-Rudel“) · İngilizce („The Wildheart Pack“)"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/0eJ7m1HS",
+      "en": "https://amzn.eu/d/09nKU98o",
+      "tr": null
+    },
+    "soonLabel": {
+      "de": "bald",
+      "en": "soon",
+      "tr": "yakında"
+    }
+  },
+  {
+    "slug": "gold-des-rheins",
+    "title": {
+      "de": "Gold des Rheins",
+      "en": "Gold des Rheins",
+      "tr": "Ren’in Altını"
+    },
+    "genre": {
+      "de": "Thriller · Köln, Dezember 2026",
+      "en": "Thriller · Cologne, December 2026",
+      "tr": "Gerilim · Köln, Aralık 2026"
+    },
+    "audience": {
+      "de": "Leserinnen und Leser von Thrillern mit realen Schauplätzen",
+      "en": "Readers of thrillers set in real places",
+      "tr": "Gerçek mekânlarda geçen gerilim okurları"
+    },
+    "blurb": {
+      "de": "Der Rhein fällt und fällt. Hinter einem kleinen Sternstein am Dreikönigenschrein im Kölner Dom liegt eine Karte, die seit achthundert Jahren niemand gesehen hat. Der junge Elektriker Mustafa schließt sich einer Crew an, die den Stein stehlen will – und seine Schwester Sudenur, Kommissarin für Kunstdelikte, spricht seit zwölf Jahren nicht mehr mit ihm. Ein Roman über einen Raub, zwei Geschwister und einen Fluss, der seit Generationen schweigt.",
+      "en": "The Rhine keeps falling. Behind a small star-carved gem on the Shrine of the Three Kings in Cologne Cathedral lies a map no one has seen for eight hundred years. Young electrician Mustafa joins a crew planning to steal it – and his sister Sudenur, an art-crime detective, hasn’t spoken to him in twelve years. A novel about a heist, two siblings and a river that has kept silent for generations.",
+      "tr": "Ren her gün biraz daha alçalıyor. Köln Katedrali’ndeki Üç Kral Lahdi’nin üstünde, yıldız oyulmuş küçük bir taşın arkasında sekiz yüz yıldır kimsenin görmediği bir harita var. Genç elektrikçi Mustafa o taşı çalmaya hazırlanan bir ekibe katılır. Sanat suçları komiseri olan ablası Sudenur ise on iki yıldır onunla konuşmuyor. Bir soygunun, iki kardeşin ve kuşaklardır susan bir nehrin romanı."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": false,
+    "covers": {
+      "de": "gold-des-rheins.webp",
+      "en": "gold-des-rheins.webp",
+      "tr": "gold-des-rheins.webp"
+    },
+    "volumes": {
+      "de": [],
+      "en": [],
+      "tr": []
+    },
+    "posters": {
+      "de": "gold-des-rheins-poster-de.webp",
+      "en": "gold-des-rheins-poster-en.webp",
+      "tr": "gold-des-rheins-poster-tr.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch · Türkisch („Ren’in Altını“)",
+      "en": "English · German · Turkish (“Ren’in Altını”)",
+      "tr": "Türkçe · Almanca („Gold des Rheins“) · İngilizce"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/0aCsvl3Z"
+    }
+  },
+  {
+    "slug": "der-teufelsbund",
+    "title": {
+      "de": "Der Teufelsbund",
+      "en": "The Devil’s Covenant",
+      "tr": "Şeytanın Ahdi"
+    },
+    "genre": {
+      "de": "Dark Romance & Psychothriller · Trilogie · ab 18",
+      "en": "Dark romance & psychological thriller · trilogy · 18+",
+      "tr": "Karanlık romantizm ve psikolojik gerilim · üçleme · 18+"
+    },
+    "audience": {
+      "de": "Erwachsene Leserinnen von Dark Romance (ab 18)",
+      "en": "Adult readers of dark romance (18+)",
+      "tr": "Karanlık romantizm okuyan yetişkinler (18+)"
+    },
+    "blurb": {
+      "de": "Er kaufte ihr Schweigen. Sie stahl seine Wahrheit. Die New Yorker Anwältin Elena Hayes nimmt das Angebot des undurchschaubaren Milliardärs Adrian Blackwood an – ein Jahr als seine Sonderberaterin, alle Schulden getilgt. Doch der Vertrag führt zurück in eine Brandnacht im Jahr 2014 – und zum Tod ihres Vaters. Und jemand schreibt ihr Nachrichten, der mehr weiß als sie selbst.",
+      "en": "He bought her silence. She stole his truth. New York lawyer Elena Hayes accepts an offer from the inscrutable billionaire Adrian Blackwood – one year as his special counsel, every debt paid off. But the contract leads back to a night in 2014, a fire – and her father’s death. And someone keeps texting her who knows more than she does.",
+      "tr": "Onun sessizliğini satın aldı. Kadın da onun gerçeğini çaldı. New Yorklu avukat Elena Hayes, gizemli milyarder Adrian Blackwood’un teklifini kabul eder: Bir yıl onun özel danışmanlığı, karşılığında bütün borçlar kapanır. Ama sözleşme, 2014’teki bir yangın gecesine ve babasının ölümüne uzanır. Ve ona mesaj atan biri, kendisinden fazlasını biliyor."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": true,
+    "covers": {
+      "de": "teufelsbund-1.webp",
+      "en": "teufelsbund-1.webp",
+      "tr": "teufelsbund-1.webp"
+    },
+    "volumes": {
+      "de": [
+        "teufelsbund-2.webp",
+        "teufelsbund-3.webp"
+      ],
+      "en": [
+        "teufelsbund-2.webp",
+        "teufelsbund-3.webp"
+      ],
+      "tr": [
+        "teufelsbund-2.webp",
+        "teufelsbund-3.webp"
+      ]
+    },
+    "posters": {
+      "de": "teufelsbund-poster-de.webp",
+      "en": "teufelsbund-poster-en.webp",
+      "tr": "teufelsbund-poster-tr.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („The Devil’s Covenant“) · Türkisch („Şeytanın Ahdi“)",
+      "en": "English · German (“Der Teufelsbund”) · Turkish (“Şeytanın Ahdi”)",
+      "tr": "Türkçe · Almanca („Der Teufelsbund“) · İngilizce („The Devil’s Covenant“)"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/09rphaXO"
+    }
+  },
+  {
+    "slug": "unter-dem-rauschen",
+    "title": {
+      "de": "Unter dem Rauschen",
+      "en": "Beneath the Noise",
+      "tr": "Gürültünün Altında"
+    },
+    "genre": {
+      "de": "Psychothriller · Familiengeheimnis",
+      "en": "Psychological thriller · family secret",
+      "tr": "Psikolojik gerilim · aile sırrı"
+    },
+    "audience": {
+      "de": "Leserinnen und Leser psychologischer Spannung",
+      "en": "Readers of psychological suspense",
+      "tr": "Psikolojik gerilim okurları"
+    },
+    "blurb": {
+      "de": "Selim Karahan restauriert alte Tonaufnahmen. Auf Kassette Nr. 17, unter einem alten Fischerlied, hört er die Stimme seiner Schwester Nur, die im Sommer 1994 ertrunken sein soll: „Sag es Selim nicht … er ist noch ein Kind.“ Dann ein Schrei. Dann Wasser. Jede Schicht Rauschen, die er entfernt, legt eine neue Lüge frei. Eine Aufnahme lügt nicht. Die Erinnerung schon.",
+      "en": "Selim Karahan restores old sound recordings. On tape no. 17, beneath an old fishermen’s song, he hears the voice of his sister Nur, who supposedly drowned in the summer of 1994: “Don’t tell Selim … he’s just a child.” Then a scream. Then water. Every layer of noise he removes uncovers another lie. A recording doesn’t lie. Memory does.",
+      "tr": "Selim Karahan bozulmuş kasetleri onaran bir ses restorasyonu uzmanıdır. 17 numaralı kasette, eski bir balıkçı türküsünün altında, 1994 yazında boğulduğu söylenen ablası Nur’un sesini duyar: “Selim’e söyleme… o daha çocuk.” Sonra bir çığlık. Sonra su. Temizlediği her gürültü başka bir yalanı ortaya çıkarır. Her ses bir şey saklar. Bazıları bir katili."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": false,
+    "covers": {
+      "de": "unter-dem-rauschen.webp",
+      "en": "unter-dem-rauschen.webp",
+      "tr": "unter-dem-rauschen.webp"
+    },
+    "volumes": {
+      "de": [],
+      "en": [],
+      "tr": []
+    },
+    "posters": {
+      "de": "unter-dem-rauschen-poster-de.webp",
+      "en": "unter-dem-rauschen-poster-en.webp",
+      "tr": "unter-dem-rauschen-poster-tr.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („Beneath the Noise“) · Türkisch („Gürültünün Altında“)",
+      "en": "English · German (“Unter dem Rauschen”) · Turkish (“Gürültünün Altında”)",
+      "tr": "Türkçe · Almanca („Unter dem Rauschen“) · İngilizce („Beneath the Noise“)"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/0iKdVplt"
+    }
+  },
+  {
+    "slug": "perchtennacht",
+    "title": {
+      "de": "Perchtennacht",
+      "en": "The Twelve Nights",
+      "tr": "On İki Gece"
+    },
+    "genre": {
+      "de": "Horrorroman · Berchtesgadener Land",
+      "en": "Horror novel · Bavarian Alps",
+      "tr": "Korku romanı · Bavyera Alpleri"
+    },
+    "audience": {
+      "de": "Leserinnen und Leser von Horror und alpinem Volksglauben",
+      "en": "Readers of horror and alpine folklore",
+      "tr": "Korku ve Alp halk inancı meraklıları"
+    },
+    "blurb": {
+      "de": "Um das Haus ihrer Großmutter zu erben, muss Lena Brandl die zwölf Rauhnächte darin verbringen. Mit ihrer zehnjährigen Tochter Mia kommt sie ins eingeschneite Bergdorf Grauwinkl. An der Tür hängen zwölf Regeln: Keine Wäsche aufhängen. Nicht antworten, wenn draußen jemand deinen Namen ruft. Am dritten Morgen führen nackte Fußspuren im Schnee zu Mias Fenster. Alle zwölf Jahre verschwindet ein Kind. 2027 ist wieder ein Jahr.",
+      "en": "To inherit her grandmother’s house, Lena Brandl must spend the twelve Rauhnächte in it. With her ten-year-old daughter Mia she arrives in the snowbound mountain village of Grauwinkl. Twelve rules hang on the door: Don’t hang out laundry. Don’t answer if someone outside calls your name. On the third morning, bare footprints in the snow lead to Mia’s window. Every twelve years a child disappears. 2027 is one of those years.",
+      "tr": "Lena Brandl, anneannesinin evini miras alabilmek için on iki Rauhnacht gecesini orada geçirmek zorundadır. On yaşındaki kızı Mia ile karla kapanmış Grauwinkl köyüne gelir. Kapıda on iki kural asılıdır: Çamaşır asma. Dışarıdan biri adını seslenirse cevap verme. Üçüncü sabah, karda Mia’nın penceresine giden çıplak ayak izleri belirir. Her on iki yılda bir çocuk kayboluyor. Sıradaki yıl bu yıl."
+    },
+    "status": "live",
+    "badge": {
+      "de": "Jetzt erhältlich",
+      "en": "Out now",
+      "tr": "Çıktı"
+    },
+    "age18": false,
+    "covers": {
+      "de": "perchtennacht.webp",
+      "en": "perchtennacht-en.webp",
+      "tr": "perchtennacht-tr.webp"
+    },
+    "volumes": {
+      "de": [],
+      "en": [],
+      "tr": []
+    },
+    "posters": {
+      "de": "perchtennacht-poster-de.webp"
+    },
+    "langsLine": {
+      "de": "Deutsch · Englisch („The Twelve Nights“) · Türkisch („On İki Gece“)",
+      "en": "English · German (“Perchtennacht”) · Turkish (“On İki Gece”)",
+      "tr": "Türkçe · Almanca („Perchtennacht“) · İngilizce („The Twelve Nights“)"
+    },
+    "buy": {
+      "de": "https://amzn.eu/d/0bLNt0Hs"
+    }
+  }
+]

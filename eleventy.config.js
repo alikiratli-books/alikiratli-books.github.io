@@ -1,8 +1,15 @@
-const { t, localePath } = require('./lib/i18n');
+const { t, localePath, validateLocalized } = require('./lib/i18n');
 const site = require('./src/_data/site.json');
 const i18n = require('./src/_data/i18n.json');
 
 module.exports = function (eleventyConfig) {
+  eleventyConfig.on('eleventy.before', () => {
+    const fresh = (f) => { delete require.cache[require.resolve(f)]; return require(f); };
+    const errs = ['i18n', 'novels', 'learning'].flatMap((name) =>
+      validateLocalized(fresh(`./src/_data/${name}.json`), site.langs, name));
+    if (errs.length) throw new Error('Eksik çeviri: ' + errs.join(', '));
+  });
+
   eleventyConfig.addPassthroughCopy({ 'src/assets': 'assets' });
 
   eleventyConfig.addFilter('t', (value, lang) => t(value, lang));

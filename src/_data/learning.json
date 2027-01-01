@@ -1,0 +1,271 @@
+{
+  "kicker": {
+    "de": "Lernbücher",
+    "en": "Workbooks",
+    "tr": "Çalışma Kitapları"
+  },
+  "heading": {
+    "de": "Lernen mit Ole",
+    "en": "Learning with Ole",
+    "tr": "Ole ile öğren"
+  },
+  "intro": {
+    "de": "Mit der Eule Ole lernen Kinder Schritt für Schritt: Regeln mit Beispielen, viele Übungen und alle Lösungen zum Selbstkontrollieren. Ein Klick aufs Cover führt direkt zu Amazon.",
+    "en": "With Ole the owl, children learn step by step: rules with examples, lots of exercises and all answers for self-checking. The workbooks are written in German for German schools. Click a cover to go straight to Amazon.",
+    "tr": "Baykuş Ole ile çocuklar adım adım öğreniyor: örnekli kurallar, bol alıştırma ve kendini kontrol etmek için tüm cevaplar. Kitaplar Alman okulları için Almanca yazıldı. Kapağa tıklayınca doğrudan Amazon'a gidersin."
+  },
+  "publisher": {
+    "logo": "ak-books-logo.webp",
+    "url": "https://www.amazon.de/stores/author/B0HNXRCQNM/allbooks",
+    "text": {
+      "de": "Lernbücher und Romane – mit Sorgfalt geschrieben, damit Lernen leichter wird.",
+      "en": "Workbooks and novels – carefully written to make learning easier.",
+      "tr": "Çalışma kitapları ve romanlar – öğrenmeyi kolaylaştırmak için özenle yazıldı."
+    },
+    "button": {
+      "de": "Alle meine Bücher bei Amazon ›",
+      "en": "All my books on Amazon ›",
+      "tr": "Amazon'daki tüm kitaplarım ›"
+    }
+  },
+  "series": [
+    {
+      "key": "richtig-schreiben",
+      "title": "Richtig schreiben mit Ole",
+      "text": {
+        "de": "Rechtschreibung systematisch lernen und üben – Lern- und Übungshefte für die Klassen 3 bis 7, mit allen Regeln, über 200 Übungen und Lösungen.",
+        "en": "German spelling, learned and practised systematically – workbooks for grades 3 to 7 with all the rules, more than 200 exercises and answers.",
+        "tr": "Almanca yazım kurallarını sistemli öğrenme ve pekiştirme: 3–7. sınıflar için tüm kuralları, 200'den fazla alıştırmayı ve cevapları içeren çalışma kitapları."
+      },
+      "badge": {
+        "de": "Bei Amazon erhältlich",
+        "en": "Available on Amazon",
+        "tr": "Amazon'da satışta"
+      },
+      "grades": [
+        {
+          "cover": "rs-3-4.webp",
+          "url": "https://www.amazon.de/dp/B0HQ5HKKGM",
+          "preview": "rs-3-4",
+          "label": {
+            "de": "Kl. 3–4",
+            "en": "Grades 3–4",
+            "tr": "3–4. sınıf"
+          }
+        },
+        {
+          "cover": "rs-5.webp",
+          "url": "https://www.amazon.de/dp/B0HQ585RS4",
+          "preview": "rs-5",
+          "label": {
+            "de": "Klasse 5",
+            "en": "Grade 5",
+            "tr": "5. sınıf"
+          }
+        },
+        {
+          "cover": "rs-6.webp",
+          "url": "https://www.amazon.de/dp/B0HQY8XVKL",
+          "preview": "rs-6",
+          "label": {
+            "de": "Klasse 6",
+            "en": "Grade 6",
+            "tr": "6. sınıf"
+          }
+        },
+        {
+          "cover": "rs-7.webp",
+          "url": "https://www.amazon.de/dp/B0HQY9NMVP",
+          "preview": "rs-7",
+          "label": {
+            "de": "Klasse 7",
+            "en": "Grade 7",
+            "tr": "7. sınıf"
+          }
+        }
+      ]
+    },
+    {
+      "key": "mathe",
+      "title": "Mathe mit Ole",
+      "text": {
+        "de": "Kopfrechnen und Mathematik systematisch lernen und üben – alle Rechentricks mit Beispielen, über 300 Übungen, Abschlusstests und Lösungen. Die Klassen 4 bis 10 sind erhältlich, Klasse 11 folgt in Kürze.",
+        "en": "Mental arithmetic and maths, learned and practised systematically – every trick with examples, more than 300 exercises, final tests and answers. Grades 4 to 10 are available, grade 11 is coming soon.",
+        "tr": "Zihinden işlem ve matematiği sistemli öğrenme ve pekiştirme: örnekli tüm işlem püf noktaları, 300'den fazla alıştırma, bitirme testleri ve cevaplar. 4–10. sınıflar satışta, 11. sınıf çok yakında."
+      },
+      "badge": {
+        "de": "Klasse 4–10 bei Amazon",
+        "en": "Grades 4–10 on Amazon",
+        "tr": "4–10. sınıflar Amazon'da"
+      },
+      "grades": [
+        {
+          "cover": "mathe-4.webp",
+          "url": "https://www.amazon.de/dp/B0HRVQH3DS",
+          "preview": "mathe-4",
+          "label": {
+            "de": "Klasse 4",
+            "en": "Grade 4",
+            "tr": "4. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-5.webp",
+          "url": "https://www.amazon.de/dp/B0HRVHYV1J",
+          "preview": "mathe-5",
+          "label": {
+            "de": "Klasse 5",
+            "en": "Grade 5",
+            "tr": "5. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-6.webp",
+          "url": "https://www.amazon.de/dp/B0HSM9DJZQ",
+          "preview": "mathe-6",
+          "label": {
+            "de": "Klasse 6",
+            "en": "Grade 6",
+            "tr": "6. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-7.webp",
+          "url": "https://www.amazon.de/dp/B0HSM4L9Q2",
+          "preview": "mathe-7",
+          "label": {
+            "de": "Klasse 7",
+            "en": "Grade 7",
+            "tr": "7. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-8.webp",
+          "url": "https://www.amazon.de/dp/B0HTFVLVGP",
+          "preview": "mathe-8",
+          "label": {
+            "de": "Klasse 8",
+            "en": "Grade 8",
+            "tr": "8. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-9.webp",
+          "url": "https://www.amazon.de/dp/B0HTG14W6J",
+          "preview": "mathe-9",
+          "label": {
+            "de": "Klasse 9",
+            "en": "Grade 9",
+            "tr": "9. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-10.webp",
+          "url": "https://amzn.eu/d/0fJv6COX",
+          "preview": null,
+          "label": {
+            "de": "Klasse 10",
+            "en": "Grade 10",
+            "tr": "10. sınıf"
+          }
+        },
+        {
+          "cover": "mathe-11.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 11",
+            "en": "Grade 11",
+            "tr": "11. sınıf"
+          }
+        }
+      ]
+    },
+    {
+      "key": "english",
+      "title": "English mit Ole",
+      "text": {
+        "de": "Wortschatz, Grammatik, Hören, Lesen und Schreiben – Lern- und Übungshefte für die Klassen 4 bis 10, orientiert am Kernlehrplan NRW, mit Hörtexten per QR-Code und Lösungen.",
+        "en": "Vocabulary, grammar, listening, reading and writing – English workbooks for German pupils in grades 4 to 10, aligned with the NRW curriculum, with audio via QR code and answers.",
+        "tr": "Kelime bilgisi, dil bilgisi, dinleme, okuma ve yazma: Alman öğrenciler için 4–10. sınıflara yönelik İngilizce çalışma kitapları. NRW müfredatına uygun, QR kodla dinleme metinleri ve cevaplarla."
+      },
+      "badge": {
+        "de": "Klasse 4 bei Amazon",
+        "en": "Grade 4 on Amazon",
+        "tr": "4. sınıf Amazon'da"
+      },
+      "grades": [
+        {
+          "cover": "english-4.webp",
+          "url": "https://amzn.eu/d/05UBJNeD",
+          "preview": null,
+          "label": {
+            "de": "Klasse 4",
+            "en": "Grade 4",
+            "tr": "4. sınıf"
+          }
+        },
+        {
+          "cover": "english-5.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 5",
+            "en": "Grade 5",
+            "tr": "5. sınıf"
+          }
+        },
+        {
+          "cover": "english-6.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 6",
+            "en": "Grade 6",
+            "tr": "6. sınıf"
+          }
+        },
+        {
+          "cover": "english-7.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 7",
+            "en": "Grade 7",
+            "tr": "7. sınıf"
+          }
+        },
+        {
+          "cover": "english-8.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 8",
+            "en": "Grade 8",
+            "tr": "8. sınıf"
+          }
+        },
+        {
+          "cover": "english-9.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 9",
+            "en": "Grade 9",
+            "tr": "9. sınıf"
+          }
+        },
+        {
+          "cover": "english-10.webp",
+          "url": null,
+          "preview": null,
+          "label": {
+            "de": "Klasse 10",
+            "en": "Grade 10",
+            "tr": "10. sınıf"
+          }
+        }
+      ]
+    }
+  ]
+}
