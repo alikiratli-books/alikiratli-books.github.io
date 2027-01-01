@@ -316,7 +316,7 @@
       {
         "key": "satz-fuer-satz",
         "title": "Satz für Satz",
-        "cover": null,
+        "cover": "satz-fuer-satz.webp",
         "url": null,
         "subtitle": {
           "de": "Deutsche Grammatik verstehen und üben · B1–C1",
@@ -324,14 +324,14 @@
           "tr": "Almanca dilbilgisini anla ve çalış · B1–C1"
         },
         "text": {
-          "de": "Jede Regel in einer kurzen Tabelle mit Beispielen, danach Übungen vom Einsetzen bis zum freien Schreiben – mit Lösungsschlüssel im Buch, zum Selbstlernen und für den Kurs.",
-          "en": "Every rule in a short table with examples, followed by exercises from gap-filling to free writing – with the answer key in the book, for self-study and for courses.",
-          "tr": "Her kural örnekli kısa bir tabloda, ardından boşluk doldurmadan serbest yazmaya uzanan alıştırmalar; cevap anahtarı kitabın içinde. Tek başına çalışmaya da kursa da uygun."
+          "de": "22 Kapitel von den Zeitformen bis zum Nominalstil: 109 Grammatiktafeln mit Beispielen, über 350 Übungen mit mehr als 2.400 Aufgaben – vom Einsetzen bis zum freien Schreiben – und der Lösungsschlüssel im Buch. Für Selbstlernende und Kurse.",
+          "en": "22 chapters from the tenses to the nominal style: 109 grammar tables with examples, more than 350 exercises with over 2,400 tasks – from gap-filling to free writing – and the answer key in the book. For self-study and courses.",
+          "tr": "Zamanlardan isim ağırlıklı üsluba 22 bölüm: örnekli 109 dilbilgisi tablosu, boşluk doldurmadan serbest yazmaya 2.400'den fazla görevle 350'yi aşkın alıştırma ve kitabın içinde cevap anahtarı. Tek başına çalışanlar ve kurslar için."
         },
         "badge": {
-          "de": "In Arbeit",
-          "en": "In progress",
-          "tr": "Yazılıyor"
+          "de": "Bald bei Amazon",
+          "en": "Coming soon to Amazon",
+          "tr": "Yakında Amazon'da"
         }
       },
       {

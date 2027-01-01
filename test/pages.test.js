@@ -187,3 +187,17 @@ test('og:image her sayfada JPG ve dosya mevcut', () => {
     assert.ok(fs.existsSync('_site' + m[1]), m[1]);
   }
 });
+
+test('Satz für Satz kapağı ve "yakında Amazon" rozeti, henüz link yok', () => {
+  const badges = { de: 'Bald bei Amazon', en: 'Coming soon to Amazon', tr: "Yakında Amazon'da" };
+  const pages = { de: '_site/lernbuecher/index.html', en: '_site/en/learning-books/index.html', tr: '_site/tr/egitim-kitaplari/index.html' };
+  for (const [lang, f] of Object.entries(pages)) {
+    const h = read(f);
+    const start = h.lastIndexOf('<article', h.indexOf('satz-fuer-satz.webp'));
+    const card = h.slice(start, h.indexOf('</article>', start)).replace(/&#39;/g, "'");
+    assert.match(h, /<img src="\/assets\/img\/books\/satz-fuer-satz\.webp" alt="Satz für Satz – Cover"/, f);
+    assert.ok(card.includes(badges[lang]), `${lang} rozet`);
+    assert.match(card, /109/, `${lang} tablo sayısı`);
+    assert.doesNotMatch(card, /lang-book-ph/, f);
+  }
+});
