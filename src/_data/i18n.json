@@ -1,0 +1,38 @@
+{
+  "slugs": {
+    "novels": { "de": "romane", "en": "novels", "tr": "romanlar" },
+    "learning": { "de": "lernbuecher", "en": "learning-books", "tr": "egitim-kitaplari" },
+    "about": { "de": "ueber-mich", "en": "about", "tr": "hakkimda" },
+    "publishers": { "de": "fuer-verlage", "en": "publishers", "tr": "yayinevleri" }
+  },
+  "nav": {
+    "home": { "de": "Start", "en": "Home", "tr": "Ana sayfa" },
+    "novels": { "de": "Romane", "en": "Novels", "tr": "Romanlar" },
+    "learning": { "de": "Lernbücher", "en": "Learning books", "tr": "Eğitim kitapları" },
+    "about": { "de": "Über mich", "en": "About", "tr": "Hakkımda" },
+    "publishers": { "de": "Für Verlage", "en": "For publishers", "tr": "Yayınevleri için" }
+  },
+  "ui": {
+    "skip": { "de": "Zum Inhalt springen", "en": "Skip to content", "tr": "İçeriğe geç" },
+    "mainNav": { "de": "Hauptnavigation", "en": "Main navigation", "tr": "Ana menü" },
+    "language": { "de": "Sprache", "en": "Language", "tr": "Dil" },
+    "openMenu": { "de": "Menü öffnen", "en": "Open menu", "tr": "Menüyü aç" },
+    "imageView": { "de": "Bildansicht", "en": "Image view", "tr": "Görsel" },
+    "tagline": { "de": "Autor", "en": "Author", "tr": "Yazar" }
+  },
+  "meta": {
+    "title": { "de": "Ali Kıratlı – Autor", "en": "Ali Kıratlı – Author", "tr": "Ali Kıratlı – Yazar" },
+    "description": {
+      "de": "Ali Kıratlı schreibt Romane auf Deutsch, Englisch und Türkisch – Krimi, Science-Fiction, historische Romane und Kinderbücher – sowie die Lernbuchreihen mit Ole.",
+      "en": "Ali Kıratlı writes novels in German, English and Turkish – crime, science fiction, historical fiction and children's books – and the Ole learning book series.",
+      "tr": "Ali Kıratlı Almanca, İngilizce ve Türkçe romanlar yazıyor: polisiye, bilimkurgu, tarihî roman ve çocuk kitapları; ayrıca Ole eğitim kitabı serisi."
+    }
+  },
+  "home": {
+    "heading": {
+      "de": "Geschichten zwischen zwei Kulturen",
+      "en": "Stories between two cultures",
+      "tr": "İki kültür arasında hikâyeler"
+    }
+  }
+}

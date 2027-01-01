@@ -1,0 +1,55 @@
+{%- set alt = altPaths if altPaths else {} -%}
+{%- set pageTitle = (title ~ " – " ~ (i18n.meta.title | t(lang))) if title else (i18n.meta.title | t(lang)) -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ description or (i18n.meta.description | t(lang)) }}">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ description or (i18n.meta.description | t(lang)) }}">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/books/letzte-stunde.webp' }}">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  {%- for l in site.langs %}
+  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ alt[l] or (l | localePath(pageKey)) }}">
+  {%- endfor %}
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="author">
+<a class="skip" href="#main">{{ i18n.ui.skip | t(lang) }}</a>
+
+<header class="site-header">
+  <nav class="container nav" aria-label="{{ i18n.ui.mainNav | t(lang) }}">
+    <a href="{{ lang | localePath('home') }}" class="brand"><span class="mono">AK</span> Ali Kıratlı</a>
+    <div class="nav-right">
+    <ul>
+      {%- for key in ['novels', 'learning', 'about', 'publishers'] %}
+      <li><a href="{{ lang | localePath(key) }}"{% if key == pageKey %} aria-current="page"{% endif %}>{{ i18n.nav[key] | t(lang) }}</a></li>
+      {%- endfor %}
+    </ul>
+    <div class="lang" aria-label="{{ i18n.ui.language | t(lang) }}">
+      {%- for l in site.langs -%}
+      <a href="{{ alt[l] or (l | localePath(pageKey)) }}" lang="{{ l }}"{% if l == lang %} aria-current="page"{% endif %}>{{ l | upper }}</a>
+      {%- endfor -%}
+    </div>
+    <button class="nav-toggle" aria-label="{{ i18n.ui.openMenu | t(lang) }}" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+<footer>
+  <div class="container">
+    <span>© {{ year }} Ali Kıratlı</span>
+    <span><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+<div class="lightbox" role="dialog" aria-label="{{ i18n.ui.imageView | t(lang) }}"><img alt=""></div>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

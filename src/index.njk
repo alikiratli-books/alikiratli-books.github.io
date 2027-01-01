@@ -1,0 +1,16 @@
+---
+pagination:
+  data: pages.home
+  size: 1
+  alias: p
+permalink: "{{ p.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  pageKey: "home"
+---
+<section class="hero" id="top">
+  <div class="container">
+    <h1>{{ i18n.home.heading | t(lang) }}</h1>
+  </div>
+</section>
