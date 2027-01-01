@@ -10,7 +10,42 @@ eleventyComputed:
   pageKey: "home"
 ---
 <section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{{ i18n.home.eyebrow | t(lang) }}</p>
+      <h1>{{ i18n.home.heading | t(lang) }}</h1>
+      <p class="lead">{{ i18n.home.lead | t(lang) }}</p>
+      <div class="hero-actions">
+        <a href="{{ lang | localePath('novels') }}" class="btn btn-primary">{{ i18n.home.ctaNovels | t(lang) }}</a>
+        <a href="{{ lang | localePath('publishers') }}" class="btn btn-ghost">{{ i18n.home.ctaPublishers | t(lang) }}</a>
+      </div>
+    </div>
+    <div class="hero-collage" aria-hidden="true">
+      {%- set c = novels[2].covers %}<img class="c1" src="/assets/img/books/{{ c[lang] or c.de }}" alt="">
+      {%- set c = novels[1].covers %}<img class="c2" src="/assets/img/books/{{ c[lang] or c.de }}" alt="">
+      {%- set c = novels[7].covers %}<img class="c3" src="/assets/img/books/{{ c[lang] or c.de }}" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="romane">
   <div class="container">
-    <h1>{{ i18n.home.heading | t(lang) }}</h1>
+    <div class="section-head reveal">
+      <h2>{{ i18n.home.featured | t(lang) }}</h2>
+    </div>
+    <div class="novels">
+      {%- for n in novels %}{% if n.status == 'live' and loop.index0 < 5 %}
+      {%- set detail = false %}
+      {% include "novel-card.njk" %}
+      {%- endif %}{% endfor %}
+    </div>
+    <p><a class="btn btn-primary" href="{{ lang | localePath('novels') }}">{{ i18n.home.allNovels | t(lang) }}</a></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <p class="lead-dark">{{ i18n.home.publishersTeaser | t(lang) }}</p>
+    <p><a class="btn btn-dark" href="{{ lang | localePath('publishers') }}">{{ i18n.home.ctaPublishers | t(lang) }} ›</a></p>
   </div>
 </section>

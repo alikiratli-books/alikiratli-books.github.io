@@ -416,3 +416,26 @@ footer a:hover { color: var(--amber); }
   .publisher-card div { flex-basis: 180px; }
   .publisher-card .btn { margin-left: 0; }
 }
+
+/* ===== Yazar sitesi ===== */
+.author .section-head h1 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+.novel h3 a { color: inherit; text-decoration: none; }
+.novel h3 a:hover { color: var(--amber-d); }
+.novel .audience { font-size: .92rem; color: #aeb8cf; margin: .4rem 0; }
+.novel .age-note { display: table; font-size: .85rem; font-weight: 600; color: #8a1c1c; background: #fbe9e9; border-radius: 6px; padding: .25rem .6rem; margin: .2rem 0 .6rem; }
+.novel-detail { margin-top: 1rem; }
+.novel-detail .novel-title { color: #fff; margin: .7rem 0 .3rem; font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+.novel-detail { grid-template-columns: minmax(180px, 300px) 1fr; }
+.novel-detail p { font-size: 1.02rem; }
+.btn-ghost-dark { background: transparent; border: 1px solid rgba(255,255,255,.45); color: #fff; }
+.btn-ghost-dark:hover { background: #fff; color: var(--navy); }
+.portrait { width: 100%; max-width: 340px; border-radius: 14px; box-shadow: 0 12px 30px rgba(20,33,61,.18); }
+.portrait-fig { margin: 0; }
+.portrait-fig figcaption { font-size: .85rem; margin-top: .5rem; }
+.editions { padding-left: 1.2rem; line-height: 1.8; }
+.muted { color: var(--muted); font-size: .9rem; }
+.lead-dark { font-size: 1.15rem; max-width: 46em; }
+#verlage h2 { margin-top: 2.2rem; }
+.author .about-grid { grid-template-columns: minmax(220px, 340px) 1fr; align-items: start; }
+.author .about-grid h2 { margin-top: 0; font-size: 1.5rem; }
+@media (max-width: 860px) { .author .about-grid { grid-template-columns: 1fr; } }

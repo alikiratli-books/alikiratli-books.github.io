@@ -11,7 +11,7 @@ menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
 }));
 
 // Jahr im Footer
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // Einblenden beim Scrollen (nur wenn JS läuft; ?static schaltet es ab)
 if (!location.search.includes("static") && "IntersectionObserver" in window) document.documentElement.classList.add("js");
@@ -39,7 +39,7 @@ if (peeks.length) {
   const T = { de: ['Leseprobe', 'Seite', 'Bei Amazon kaufen', 'Ausgewählte Seiten · nur zur Ansicht', 'Schließen', 'Zurück', 'Weiter'],
               en: ['Sample pages', 'Page', 'Buy on Amazon', 'Selected pages · view only', 'Close', 'Previous', 'Next'],
               tr: ['Örnek sayfalar', 'Sayfa', "Amazon'da satın al", 'Seçilmiş sayfalar · yalnızca görüntüleme', 'Kapat', 'Geri', 'İleri'] }[lang] || [];
-  const base = lang === 'de' ? '' : '../';
+  const base = '/';
   const N = 6;
   const r = document.createElement('div');
   r.className = 'reader'; r.setAttribute('role', 'dialog'); r.setAttribute('aria-modal', 'true');

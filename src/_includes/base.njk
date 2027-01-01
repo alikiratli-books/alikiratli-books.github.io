@@ -1,4 +1,4 @@
-{%- set alt = altPaths if altPaths else {} -%}
+{%- set sfx = altSuffix or '' -%}
 {%- set pageTitle = (title ~ " – " ~ (i18n.meta.title | t(lang))) if title else (i18n.meta.title | t(lang)) -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
@@ -12,7 +12,7 @@
   <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/books/letzte-stunde.webp' }}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   {%- for l in site.langs %}
-  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ alt[l] or (l | localePath(pageKey)) }}">
+  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ l | localePath(pageKey) }}{{ sfx }}">
   {%- endfor %}
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
@@ -30,7 +30,7 @@
     </ul>
     <div class="lang" aria-label="{{ i18n.ui.language | t(lang) }}">
       {%- for l in site.langs -%}
-      <a href="{{ alt[l] or (l | localePath(pageKey)) }}" lang="{{ l }}"{% if l == lang %} aria-current="page"{% endif %}>{{ l | upper }}</a>
+      <a href="{{ l | localePath(pageKey) }}{{ sfx }}" lang="{{ l }}"{% if l == lang %} aria-current="page"{% endif %}>{{ l | upper }}</a>
       {%- endfor -%}
     </div>
     <button class="nav-toggle" aria-label="{{ i18n.ui.openMenu | t(lang) }}" aria-expanded="false">☰</button>
@@ -44,7 +44,7 @@
 
 <footer>
   <div class="container">
-    <span>© {{ year }} Ali Kıratlı</span>
+    <span>© <span id="year">{{ year }}</span> Ali Kıratlı</span>
     <span><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>

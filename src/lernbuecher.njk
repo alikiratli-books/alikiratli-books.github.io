@@ -1,0 +1,49 @@
+---
+pagination:
+  data: pages.learning
+  size: 1
+  alias: p
+permalink: "{{ p.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  pageKey: "learning"
+  title: "{{ i18n.nav.learning | t(p.lang) }}"
+---
+<section id="lernbuecher" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">{{ learning.kicker | t(lang) }}</span>
+      <h1>{{ learning.heading | t(lang) }}</h1>
+      <p>{{ learning.intro | t(lang) }}</p>
+    </div>
+    <a class="publisher-card reveal" href="{{ learning.publisher.url }}" target="_blank" rel="noopener">
+      <img src="/assets/img/books/{{ learning.publisher.logo }}" alt="AK Books – Ali Kıratlı" width="320" height="320" loading="lazy">
+      <div><strong>AK Books</strong><span>{{ learning.publisher.text | t(lang) }}</span></div>
+      <span class="btn btn-dark">{{ learning.publisher.button | t(lang) }}</span>
+    </a>
+    {%- for s in learning.series %}
+    <div class="series reveal">
+      <div class="series-head">
+        <div>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.text | t(lang) }}</p>
+        </div>
+        <span class="badge badge-live">{{ s.badge | t(lang) }}</span>
+      </div>
+      <div class="covers">
+        {%- for g in s.grades %}
+        {%- set label = g.label | t(lang) %}
+        {%- if g.url %}
+        <div class="cover-item"><a class="cover" href="{{ g.url }}" target="_blank" rel="noopener"><img src="/assets/img/books/{{ g.cover }}" alt="{{ s.title }} – {{ label }}" loading="lazy"><span class="cap">{{ label }} <em>AMAZON ›</em></span></a>
+          {%- if g.preview %}<button class="peek" type="button" data-book="{{ g.preview }}" data-title="{{ s.title }} – {{ label }}" data-buy="{{ g.url }}">{{ i18n.card.lookInside | t(lang) }}</button>{% endif -%}
+        </div>
+        {%- else %}
+        <div class="cover soon"><img src="/assets/img/books/{{ g.cover }}" alt="{{ s.title }} – {{ label }}" loading="lazy"><span class="cap">{{ label }} <em>{{ i18n.card.soon | t(lang) }}</em></span></div>
+        {%- endif %}
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

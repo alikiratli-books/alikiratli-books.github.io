@@ -13,3 +13,75 @@ test('her dilde ana sayfa var ve lang/hreflang doğru', () => {
 test('dil seçici aynı sayfanın karşılığına gider', () => {
   assert.match(read('_site/en/index.html'), /href="\/tr\/"/);
 });
+
+const { exists, allHtml } = require('./helpers');
+const novels = require('../src/_data/novels.json');
+const langs = { de: '', tr: 'tr/', en: 'en/' };
+const slugs = {
+  de: ['romane', 'lernbuecher', 'ueber-mich', 'fuer-verlage'],
+  tr: ['romanlar', 'egitim-kitaplari', 'hakkimda', 'yayinevleri'],
+  en: ['novels', 'learning-books', 'about', 'publishers'],
+};
+
+test('tüm sayfalar her dilde var', () => {
+  for (const l of Object.keys(langs)) for (const s of slugs[l]) assert.ok(exists(`_site/${langs[l]}${s}/index.html`), `${l}/${s}`);
+  assert.ok(exists('_site/impressum.html'));
+  assert.ok(exists('_site/datenschutz.html'));
+});
+
+test('her roman her dilde detay sayfasına sahip', () => {
+  for (const n of novels) for (const l of Object.keys(langs)) {
+    assert.ok(exists(`_site/${langs[l]}${slugs[l][0]}/${n.slug}/index.html`), `${l}/${n.slug}`);
+  }
+});
+
+test('detay sayfasında dil seçici aynı romanın karşılığına gider', () => {
+  assert.match(read('_site/en/novels/die-letzte-stunde/index.html'), /href="\/tr\/romanlar\/die-letzte-stunde\/"/);
+});
+
+test('boş veya null link yok', () => {
+  for (const f of allHtml('_site')) assert.doesNotMatch(read(f), /(href|src)="(|null|undefined)"/, f);
+});
+
+test('undefined veya [object Object] metni yok', () => {
+  for (const f of allHtml('_site')) assert.doesNotMatch(read(f), />[^<]*(undefined|\[object Object\])[^<]*</, f);
+});
+
+test('satın alma linki olmayan dilde devre dışı buton', () => {
+  const html = read('_site/tr/romanlar/die-letzte-stunde/index.html');
+  assert.match(html, /btn-disabled/);
+  assert.match(html, /href="https:\/\/amzn\.eu\/d\/0h6Zt6lA"/);
+});
+
+test('18+ roman yaş notu taşır, diğerleri taşımaz', () => {
+  assert.match(read('_site/romane/der-teufelsbund/index.html'), /class="age-note"/);
+  assert.doesNotMatch(read('_site/romane/das-wildherz-rudel/index.html'), /class="age-note"/);
+});
+
+test('Für Verlage: haklar cümlesi ve YZ notu', () => {
+  const de = read('_site/fuer-verlage/index.html');
+  assert.match(de, /Die Verlagsrechte für alle Sprachen sind verhandelbar\./);
+  assert.match(de, /Hinweis zur Verwendung künstlicher Intelligenz/);
+  assert.match(read('_site/en/publishers/index.html'), /Publishing rights for all languages are open for negotiation\./);
+  assert.match(read('_site/tr/yayinevleri/index.html'), /Tüm diller için yayın hakları görüşmeye açıktır\./);
+});
+
+test('YZ notu roman kartlarında yok', () => {
+  assert.doesNotMatch(read('_site/romane/index.html'), /künstlicher Intelligenz/);
+});
+
+test('Über mich: NRW, IT geçmişi linksiz', () => {
+  const html = read('_site/ueber-mich/index.html');
+  assert.match(html, /NRW|Nordrhein-Westfalen/);
+  assert.doesNotMatch(html, /alikiratli\.github\.io|github\.com/);
+});
+
+test('Impressum Wuppertal adresini içerir', () => {
+  assert.match(read('_site/impressum.html'), /42289 Wuppertal/);
+});
+
+test('Lernbücher: 10 önizleme butonu ve AK Books kartı', () => {
+  const html = read('_site/lernbuecher/index.html');
+  assert.equal((html.match(/class="peek"/g) || []).length, 10);
+  assert.match(html, /publisher-card/);
+});

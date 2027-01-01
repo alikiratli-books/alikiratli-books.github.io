@@ -1,0 +1,61 @@
+---
+pagination:
+  data: pages.publishers
+  size: 1
+  alias: p
+permalink: "{{ p.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  pageKey: "publishers"
+  title: "{{ i18n.nav.publishers | t(p.lang) }}"
+---
+{%- set P = i18n.publishers %}
+<section id="verlage">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">{{ P.kicker | t(lang) }}</span>
+      <h1>{{ P.heading | t(lang) }}</h1>
+    </div>
+    <div class="about-grid">
+      <figure class="portrait-fig">
+        <img class="portrait" src="/assets/img/portrait.webp" alt="{{ P.photo | t(lang) }}: Ali Kıratlı" width="412" height="515">
+        <figcaption><a href="/assets/img/portrait.webp" target="_blank" rel="noopener">{{ P.photoDownload | t(lang) }}</a></figcaption>
+      </figure>
+      <div>
+        <h2>{{ P.shortBioHeading | t(lang) }}</h2>
+        <p>{{ P.shortBio | t(lang) }}</p>
+        <h2>{{ P.longBioHeading | t(lang) }}</h2>
+        {%- for para in i18n.about.paragraphs %}
+        <p>{{ para | t(lang) }}</p>
+        {%- endfor %}
+      </div>
+    </div>
+
+    <h2>{{ P.editionsHeading | t(lang) }}</h2>
+    <ul class="editions">
+      {%- for n in novels %}{% if n.buy %}
+      <li><a href="{{ lang | localePath('novels') }}{{ n.slug }}/">{{ n.title | t(lang) }}</a> – {{ n.genre | t(lang) }}:
+        {% for ed, url in n.buy %}{% if url %}<a href="{{ url }}" target="_blank" rel="noopener">{{ i18n.card.editions[ed] | t(lang) }}</a>{% if not loop.last %}, {% endif %}{% endif %}{% endfor %}
+      </li>
+      {%- endif %}{% endfor %}
+    </ul>
+    <p class="muted">{{ P.editionsNote | t(lang) }}</p>
+
+    <h2>{{ P.inProgressHeading | t(lang) }}</h2>
+    <ul class="editions">
+      {%- for n in novels %}{% if n.status == 'edit' %}
+      <li><a href="{{ lang | localePath('novels') }}{{ n.slug }}/">{{ n.title | t(lang) }}</a> – {{ n.genre | t(lang) }}</li>
+      {%- endif %}{% endfor %}
+    </ul>
+
+    <h2>{{ P.rightsHeading | t(lang) }}</h2>
+    <p>{{ P.rights | t(lang) }}</p>
+
+    <h2>{{ P.aiHeading | t(lang) }}</h2>
+    <p>{{ P.aiText | t(lang) }}</p>
+
+    <h2>{{ P.contactHeading | t(lang) }}</h2>
+    <p>{{ P.contactText | t(lang) }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+</section>

@@ -1,0 +1,47 @@
+{#- Expects: n (novel), lang, detail (bool: render on the detail page) -#}
+{%- set cover = n.covers[lang] or n.covers.de -%}
+{%- set vols = n.volumes[lang] if (n.volumes and n.volumes[lang]) else [] -%}
+{%- set detailUrl = (lang | localePath('novels')) ~ n.slug ~ '/' -%}
+<article class="novel{% if detail %} novel-detail{% endif %} reveal" id="{{ n.slug }}">
+  <img src="/assets/img/books/{{ cover }}" alt="{{ n.title | t(lang) }} – Cover" loading="lazy">
+  <div>
+    <span class="badge badge-{{ n.status }}">{{ n.badge | t(lang) }}</span>
+    {%- if detail %}
+    <h1 class="novel-title">{{ n.title | t(lang) }}</h1>
+    {%- else %}
+    <h3 style="margin-top:.7rem"><a href="{{ detailUrl }}">{{ n.title | t(lang) }}</a></h3>
+    {%- endif %}
+    <span class="genre">{{ n.genre | t(lang) }}</span>
+    <p>{{ n.blurb | t(lang) }}</p>
+    <p class="audience"><strong>{{ i18n.card.audience | t(lang) }}:</strong> {{ n.audience | t(lang) }}</p>
+    {%- if n.age18 %}
+    <p class="age-note">{{ i18n.card.age18 | t(lang) }}</p>
+    {%- endif %}
+    <span class="langs">{{ n.langsLine | t(lang) }}</span>
+    {%- if vols.length %}
+    <div class="vols" aria-hidden="true">
+      {%- for v in vols %}<img src="/assets/img/books/{{ v }}" alt="">{% endfor -%}
+    </div>
+    {%- endif %}
+    {%- if n.buy %}
+    <div class="buy-links" aria-label="{{ i18n.card.buy | t(lang) }}">
+      {%- for ed, url in n.buy %}
+      {%- if url %}
+      <a class="btn btn-primary" href="{{ url }}" target="_blank" rel="noopener">{{ i18n.card.editions[ed] | t(lang) }} ›</a>
+      {%- else %}
+      <span class="btn btn-disabled" aria-disabled="true">{{ i18n.card.editions[ed] | t(lang) }} · {{ n.soonLabel | t(lang) }}</span>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- if n.buyNote %}<span class="buy-note">{{ n.buyNote | t(lang) }}</span>{% endif %}
+    {%- endif %}
+    <div class="buy-links">
+      {%- if n.posters and n.posters[lang] %}
+      <button class="btn btn-poster" type="button" data-lightbox="/assets/img/books/{{ n.posters[lang] }}" data-alt="{{ n.title | t(lang) }}">{{ i18n.card.poster | t(lang) }}</button>
+      {%- endif %}
+      {%- if not detail %}
+      <a class="btn btn-ghost-dark" href="{{ detailUrl }}">{{ i18n.card.details | t(lang) }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</article>

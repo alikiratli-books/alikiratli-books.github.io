@@ -1,27 +1,91 @@
 {
   "slugs": {
-    "novels": { "de": "romane", "en": "novels", "tr": "romanlar" },
-    "learning": { "de": "lernbuecher", "en": "learning-books", "tr": "egitim-kitaplari" },
-    "about": { "de": "ueber-mich", "en": "about", "tr": "hakkimda" },
-    "publishers": { "de": "fuer-verlage", "en": "publishers", "tr": "yayinevleri" }
+    "novels": {
+      "de": "romane",
+      "en": "novels",
+      "tr": "romanlar"
+    },
+    "learning": {
+      "de": "lernbuecher",
+      "en": "learning-books",
+      "tr": "egitim-kitaplari"
+    },
+    "about": {
+      "de": "ueber-mich",
+      "en": "about",
+      "tr": "hakkimda"
+    },
+    "publishers": {
+      "de": "fuer-verlage",
+      "en": "publishers",
+      "tr": "yayinevleri"
+    }
   },
   "nav": {
-    "home": { "de": "Start", "en": "Home", "tr": "Ana sayfa" },
-    "novels": { "de": "Romane", "en": "Novels", "tr": "Romanlar" },
-    "learning": { "de": "Lernbücher", "en": "Learning books", "tr": "Eğitim kitapları" },
-    "about": { "de": "Über mich", "en": "About", "tr": "Hakkımda" },
-    "publishers": { "de": "Für Verlage", "en": "For publishers", "tr": "Yayınevleri için" }
+    "home": {
+      "de": "Start",
+      "en": "Home",
+      "tr": "Ana sayfa"
+    },
+    "novels": {
+      "de": "Romane",
+      "en": "Novels",
+      "tr": "Romanlar"
+    },
+    "learning": {
+      "de": "Lernbücher",
+      "en": "Learning books",
+      "tr": "Eğitim kitapları"
+    },
+    "about": {
+      "de": "Über mich",
+      "en": "About",
+      "tr": "Hakkımda"
+    },
+    "publishers": {
+      "de": "Für Verlage",
+      "en": "For publishers",
+      "tr": "Yayınevleri için"
+    }
   },
   "ui": {
-    "skip": { "de": "Zum Inhalt springen", "en": "Skip to content", "tr": "İçeriğe geç" },
-    "mainNav": { "de": "Hauptnavigation", "en": "Main navigation", "tr": "Ana menü" },
-    "language": { "de": "Sprache", "en": "Language", "tr": "Dil" },
-    "openMenu": { "de": "Menü öffnen", "en": "Open menu", "tr": "Menüyü aç" },
-    "imageView": { "de": "Bildansicht", "en": "Image view", "tr": "Görsel" },
-    "tagline": { "de": "Autor", "en": "Author", "tr": "Yazar" }
+    "skip": {
+      "de": "Zum Inhalt springen",
+      "en": "Skip to content",
+      "tr": "İçeriğe geç"
+    },
+    "mainNav": {
+      "de": "Hauptnavigation",
+      "en": "Main navigation",
+      "tr": "Ana menü"
+    },
+    "language": {
+      "de": "Sprache",
+      "en": "Language",
+      "tr": "Dil"
+    },
+    "openMenu": {
+      "de": "Menü öffnen",
+      "en": "Open menu",
+      "tr": "Menüyü aç"
+    },
+    "imageView": {
+      "de": "Bildansicht",
+      "en": "Image view",
+      "tr": "Görsel"
+    },
+    "tagline": {
+      "de": "Autor",
+      "en": "Author",
+      "tr": "Yazar"
+    }
   },
   "meta": {
-    "title": { "de": "Ali Kıratlı – Autor", "en": "Ali Kıratlı – Author", "tr": "Ali Kıratlı – Yazar" },
+    "title": {
+      "de": "Ali Kıratlı – Autor",
+      "en": "Ali Kıratlı – Author",
+      "tr": "Ali Kıratlı – Yazar"
+    },
     "description": {
       "de": "Ali Kıratlı schreibt Romane auf Deutsch, Englisch und Türkisch – Krimi, Science-Fiction, historische Romane und Kinderbücher – sowie die Lernbuchreihen mit Ole.",
       "en": "Ali Kıratlı writes novels in German, English and Turkish – crime, science fiction, historical fiction and children's books – and the Ole learning book series.",
@@ -29,10 +93,247 @@
     }
   },
   "home": {
+    "eyebrow": {
+      "de": "Autor · Romane in drei Sprachen",
+      "en": "Author · novels in three languages",
+      "tr": "Yazar · üç dilde romanlar"
+    },
     "heading": {
       "de": "Geschichten zwischen zwei Kulturen",
       "en": "Stories between two cultures",
       "tr": "İki kültür arasında hikâyeler"
+    },
+    "lead": {
+      "de": "Ich schreibe Romane auf Deutsch, Englisch und Türkisch – vom Krimi über Science-Fiction und historische Liebesromane bis zum Kinderbuch.",
+      "en": "I write novels in German, English and Turkish – from crime and science fiction to historical romance and children’s books.",
+      "tr": "Almanca, İngilizce ve Türkçe romanlar yazıyorum: polisiyeden bilimkurguya, tarihî aşk romanından çocuk kitaplarına kadar."
+    },
+    "ctaNovels": {
+      "de": "Zu den Romanen",
+      "en": "See the novels",
+      "tr": "Romanlara göz at"
+    },
+    "ctaPublishers": {
+      "de": "Für Verlage",
+      "en": "For publishers",
+      "tr": "Yayınevleri için"
+    },
+    "featured": {
+      "de": "Aktuelle Romane",
+      "en": "Current novels",
+      "tr": "Güncel romanlar"
+    },
+    "allNovels": {
+      "de": "Alle Romane ›",
+      "en": "All novels ›",
+      "tr": "Tüm romanlar ›"
+    },
+    "publishersTeaser": {
+      "de": "Sie sind Verlag oder Agentur? Auf der Seite für Verlage finden Sie Kurzbiografie, Autorenfoto, die bisher erschienenen Ausgaben und den direkten Kontakt.",
+      "en": "Are you a publisher or agent? The publishers page has a short bio, an author photo, the editions published so far and direct contact details.",
+      "tr": "Yayınevi ya da ajans mısınız? Yayınevleri sayfasında kısa biyografi, yazar fotoğrafı, şimdiye kadar çıkan baskılar ve doğrudan iletişim bilgisi var."
+    }
+  },
+  "novelsPage": {
+    "kicker": {
+      "de": "Romane",
+      "en": "Novels",
+      "tr": "Romanlar"
+    },
+    "heading": {
+      "de": "Meine Romane",
+      "en": "My novels",
+      "tr": "Romanlarım"
+    },
+    "intro": {
+      "de": "Die ersten Romane sind erschienen, weitere befinden sich im Lektorat – auf Deutsch, Englisch und Türkisch.",
+      "en": "My first novels are out, more are being edited – in German, English and Turkish.",
+      "tr": "İlk romanlarım çıktı, diğerleri editörlükte – Almanca, İngilizce ve Türkçe."
+    }
+  },
+  "card": {
+    "audience": {
+      "de": "Für",
+      "en": "For",
+      "tr": "Kimler için"
+    },
+    "languages": {
+      "de": "Sprachen",
+      "en": "Languages",
+      "tr": "Diller"
+    },
+    "poster": {
+      "de": "🖼 Plakat ansehen",
+      "en": "🖼 View poster",
+      "tr": "🖼 Afişi gör"
+    },
+    "details": {
+      "de": "Mehr zum Buch ›",
+      "en": "More about the book ›",
+      "tr": "Kitap hakkında ›"
+    },
+    "age18": {
+      "de": "Für Erwachsene ab 18 Jahren. Enthält explizite Inhalte.",
+      "en": "For adults 18+. Contains explicit content.",
+      "tr": "18 yaş üstü yetişkinler içindir. Açık içerik barındırır."
+    },
+    "buy": {
+      "de": "Kaufen",
+      "en": "Buy",
+      "tr": "Satın al"
+    },
+    "back": {
+      "de": "‹ Alle Romane",
+      "en": "‹ All novels",
+      "tr": "‹ Tüm romanlar"
+    },
+    "editions": {
+      "de": {
+        "de": "Deutsch",
+        "en": "German",
+        "tr": "Almanca"
+      },
+      "en": {
+        "de": "Englisch",
+        "en": "English",
+        "tr": "İngilizce"
+      },
+      "tr": {
+        "de": "Türkisch",
+        "en": "Turkish",
+        "tr": "Türkçe"
+      }
+    },
+    "edition": {
+      "de": "Ausgabe",
+      "en": "edition",
+      "tr": "baskı"
+    },
+    "lookInside": {
+      "de": "📖 Blick ins Buch",
+      "en": "📖 Look inside",
+      "tr": "📖 Kitaba göz at"
+    },
+    "soon": {
+      "de": "BALD",
+      "en": "SOON",
+      "tr": "YAKINDA"
+    }
+  },
+  "about": {
+    "heading": {
+      "de": "Über mich",
+      "en": "About me",
+      "tr": "Hakkımda"
+    },
+    "paragraphs": [
+      {
+        "de": "Ich bin in Bursa in der Türkei geboren und lebe seit 2020 in Nordrhein-Westfalen (NRW). Ich schreibe auf Türkisch, Englisch und Deutsch und veröffentliche in allen drei Sprachen.",
+        "en": "I was born in Bursa, Turkey, and have lived in North Rhine-Westphalia (NRW), Germany, since 2020. I write in Turkish, English and German and publish in all three languages.",
+        "tr": "Türkiye’de Bursa’da doğdum, 2020’den beri Almanya’da Kuzey Ren-Vestfalya (NRW) eyaletinde yaşıyorum. Türkçe, İngilizce ve Almanca yazıyor, üç dilde de yayımlıyorum."
+      },
+      {
+        "de": "Meine Bücher reichen vom Kriminalroman und Thriller über Science-Fiction und historische Romane bis zum Kinderbuch. Oft verbinden sie reale Schauplätze aus dem Ruhrgebiet und dem Bergischen Land mit den Geschichten von Menschen, die zwischen zwei Kulturen leben.",
+        "en": "My books range from crime fiction and thrillers to science fiction, historical fiction and children’s books. They often set the stories of people living between two cultures against real places in the Ruhr and the Bergisches Land.",
+        "tr": "Kitaplarım polisiye ve gerilimden bilimkurguya, tarihî romandan çocuk kitaplarına uzanıyor. Çoğu zaman Ruhr ve Bergisches Land bölgesinin gerçek mekânlarını, iki kültür arasında yaşayan insanların hikâyeleriyle buluşturuyorum."
+      },
+      {
+        "de": "Für Schulkinder schreibe ich außerdem die Lernbuchreihen mit der Eule Ole.",
+        "en": "For schoolchildren I also write the learning book series with Ole the owl.",
+        "tr": "Okul çocukları için ayrıca baykuş Ole ile eğitim kitabı serilerini yazıyorum."
+      },
+      {
+        "de": "Neben dem Schreiben arbeite ich als Softwareentwickler.",
+        "en": "Alongside writing, I work as a software developer.",
+        "tr": "Yazmanın yanında yazılım geliştirici olarak çalışıyorum."
+      }
+    ],
+    "contact": {
+      "de": "Post von Leserinnen und Lesern ist jederzeit willkommen:",
+      "en": "Readers are always welcome to write:",
+      "tr": "Okurlarımdan haber almaktan mutluluk duyarım:"
+    }
+  },
+  "publishers": {
+    "kicker": {
+      "de": "Für Verlage & Presse",
+      "en": "For publishers & press",
+      "tr": "Yayınevleri ve basın için"
+    },
+    "heading": {
+      "de": "Informationen für Verlage und Agenturen",
+      "en": "Information for publishers and agents",
+      "tr": "Yayınevleri ve ajanslar için bilgiler"
+    },
+    "shortBioHeading": {
+      "de": "Kurzbiografie",
+      "en": "Short bio",
+      "tr": "Kısa biyografi"
+    },
+    "shortBio": {
+      "de": "Ali Kıratlı, geboren in Bursa (Türkei), lebt in NRW und schreibt Romane und Kinderbücher auf Deutsch, Englisch und Türkisch.",
+      "en": "Ali Kıratlı, born in Bursa, Turkey, lives in North Rhine-Westphalia and writes novels and children’s books in German, English and Turkish.",
+      "tr": "Bursa doğumlu Ali Kıratlı, Almanya’nın Kuzey Ren-Vestfalya eyaletinde yaşıyor; Almanca, İngilizce ve Türkçe roman ve çocuk kitapları yazıyor."
+    },
+    "longBioHeading": {
+      "de": "Biografie",
+      "en": "Biography",
+      "tr": "Biyografi"
+    },
+    "photo": {
+      "de": "Autorenfoto",
+      "en": "Author photo",
+      "tr": "Yazar fotoğrafı"
+    },
+    "photoDownload": {
+      "de": "Foto in voller Größe öffnen",
+      "en": "Open full-size photo",
+      "tr": "Fotoğrafı tam boyutta aç"
+    },
+    "editionsHeading": {
+      "de": "Erschienene Ausgaben",
+      "en": "Published editions",
+      "tr": "Yayımlanan baskılar"
+    },
+    "editionsNote": {
+      "de": "Taschenbuch und E-Book, im Selbstverlag.",
+      "en": "Paperback and e-book, self-published.",
+      "tr": "Karton kapak ve e-kitap, yazarın kendi yayını."
+    },
+    "inProgressHeading": {
+      "de": "Im Lektorat",
+      "en": "In editing",
+      "tr": "Editörlükte"
+    },
+    "rightsHeading": {
+      "de": "Rechte",
+      "en": "Rights",
+      "tr": "Haklar"
+    },
+    "rights": {
+      "de": "Die Verlagsrechte für alle Sprachen sind verhandelbar.",
+      "en": "Publishing rights for all languages are open for negotiation.",
+      "tr": "Tüm diller için yayın hakları görüşmeye açıktır."
+    },
+    "aiHeading": {
+      "de": "Hinweis zur Verwendung künstlicher Intelligenz (KI)",
+      "en": "Note on the use of artificial intelligence (AI)",
+      "tr": "Yapay zekâ (YZ) kullanımına ilişkin not"
+    },
+    "aiText": {
+      "de": "Bei der Erstellung meiner Bücher werden KI-gestützte Werkzeuge unterstützend eingesetzt. Die Cover – bei Kinderbüchern auch die Illustrationen – werden nach meinen Vorgaben mithilfe künstlicher Intelligenz erstellt; Übersetzungen werden mithilfe künstlicher Intelligenz angefertigt und anschließend redaktionell überprüft. Die Rechtschreib- und Grammatikprüfung wird teilweise durch KI-gestützte Werkzeuge unterstützt. Die inhaltliche Verantwortung liegt beim Autor.",
+      "en": "AI-assisted tools are used in a supporting role in the making of my books. Covers – and for children’s books the illustrations – are created with the help of artificial intelligence to my specifications; translations are produced with the help of artificial intelligence and subsequently reviewed editorially. Spelling and grammar checks are partly supported by AI-assisted tools. Responsibility for the content lies with the author.",
+      "tr": "Kitaplarımın hazırlanmasında yapay zekâ destekli araçlardan yardımcı olarak yararlanıyorum. Kapaklar – çocuk kitaplarında resimler de – tarifime göre yapay zekâ yardımıyla oluşturuluyor; çeviriler yapay zekâ yardımıyla yapılıp ardından editoryal olarak gözden geçiriliyor. Yazım ve dil bilgisi denetiminde kısmen yapay zekâ destekli araçlardan yararlanılıyor. İçeriğe ilişkin sorumluluk yazara aittir."
+    },
+    "contactHeading": {
+      "de": "Kontakt",
+      "en": "Contact",
+      "tr": "İletişim"
+    },
+    "contactText": {
+      "de": "Anfragen zu Manuskripten, Leseexemplaren und Rechten beantworte ich gern per E-Mail:",
+      "en": "I’m happy to answer enquiries about manuscripts, review copies and rights by email:",
+      "tr": "Müsvedde, okuma nüshası ve haklarla ilgili sorularınızı e-postayla memnuniyetle yanıtlarım:"
     }
   }
 }

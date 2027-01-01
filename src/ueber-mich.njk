@@ -1,0 +1,24 @@
+---
+pagination:
+  data: pages.about
+  size: 1
+  alias: p
+permalink: "{{ p.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  pageKey: "about"
+  title: "{{ i18n.nav.about | t(p.lang) }}"
+---
+<section id="ueber-mich">
+  <div class="container about-grid">
+    <img class="portrait" src="/assets/img/portrait.webp" alt="Ali Kıratlı" width="412" height="515">
+    <div>
+      <h1>{{ i18n.about.heading | t(lang) }}</h1>
+      {%- for para in i18n.about.paragraphs %}
+      <p>{{ para | t(lang) }}</p>
+      {%- endfor %}
+      <p>{{ i18n.about.contact | t(lang) }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+  </div>
+</section>

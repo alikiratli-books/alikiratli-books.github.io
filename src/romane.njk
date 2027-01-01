@@ -1,0 +1,27 @@
+---
+pagination:
+  data: pages.novels
+  size: 1
+  alias: p
+permalink: "{{ p.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  pageKey: "novels"
+  title: "{{ i18n.nav.novels | t(p.lang) }}"
+---
+<section id="romane">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">{{ i18n.novelsPage.kicker | t(lang) }}</span>
+      <h1>{{ i18n.novelsPage.heading | t(lang) }}</h1>
+      <p>{{ i18n.novelsPage.intro | t(lang) }}</p>
+    </div>
+    <div class="novels">
+      {%- for n in novels %}
+      {%- set detail = false %}
+      {% include "novel-card.njk" %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>

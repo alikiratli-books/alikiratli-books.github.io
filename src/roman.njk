@@ -1,0 +1,23 @@
+---
+pagination:
+  data: novelPages
+  size: 1
+  alias: np
+permalink: "{{ np.permalink }}"
+layout: base.njk
+eleventyComputed:
+  lang: "{{ np.lang }}"
+  pageKey: "novels"
+  altSuffix: "{{ np.novel.slug }}/"
+  title: "{{ np.novel.title | t(np.lang) }}"
+  description: "{{ np.novel.blurb | t(np.lang) }}"
+  ogImage: "/assets/img/books/{{ np.novel.covers[np.lang] or np.novel.covers.de }}"
+---
+<section>
+  <div class="container">
+    <p><a href="{{ lang | localePath('novels') }}">{{ i18n.card.back | t(lang) }}</a></p>
+    {%- set n = np.novel %}
+    {%- set detail = true %}
+    {% include "novel-card.njk" %}
+  </div>
+</section>
