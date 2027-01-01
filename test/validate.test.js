@@ -38,3 +38,10 @@ test('her romanın gerekli alanları var', () => {
     assert.ok(n.covers && n.covers.de, `${n.slug}.covers.de`);
   }
 });
+
+test('tamamen eksik zorunlu alan yoluyla raporlanır', () => {
+  const { validateRequired, NOVEL_REQUIRED } = require('../lib/i18n');
+  const novels = [{ slug: 'a', title: 'x' }, { slug: 'b', title: 'y', blurb: '' }];
+  assert.deepEqual(validateRequired(novels, ['title', 'blurb'], 'novels'), ['novels[0].blurb (a)', 'novels[1].blurb (b)']);
+  assert.deepEqual(validateRequired(require('../src/_data/novels.json'), NOVEL_REQUIRED, 'novels'), []);
+});
