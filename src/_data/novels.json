@@ -60,6 +60,10 @@
       "de": "Deutsch · Englisch („The Silent Mountain“) · Türkisch („Klutert Susuyor“)",
       "en": "English · German (“Klutert schweigt”) · Turkish (“Klutert Susuyor”)",
       "tr": "Türkçe · Almanca („Klutert schweigt“) · İngilizce („The Silent Mountain“)"
+    },
+    "previews": {
+      "de": "klutert-schweigt-de",
+      "en": "klutert-schweigt-en"
     }
   },
   {

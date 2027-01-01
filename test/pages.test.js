@@ -142,6 +142,7 @@ test('roman kartlarında "Mehr zum Buch" yok, yerine sayfa dilinde 15 sayfalık 
       assert.match(h, new RegExp(`class="peek[^"]*"[^>]*data-book="${slug}-${lang}"[^>]*data-pages="15"`), `${lang} ${slug}`);
       for (let i = 1; i <= 15; i++) assert.ok(fs.existsSync(`_site/assets/img/preview/${slug}-${lang}/${i}.webp`), `${slug}-${lang}/${i}`);
     }
-    assert.doesNotMatch(h, /data-book="klutert-schweigt/, f);
+    assert.match(h, new RegExp(`data-book="klutert-schweigt-${lang === 'tr' ? 'de' : lang}"[^>]*data-pages="15"`), `${lang} klutert`);
+    for (let i = 1; i <= 15; i++) assert.ok(fs.existsSync(`_site/assets/img/preview/klutert-schweigt-${lang === 'tr' ? 'de' : lang}/${i}.webp`));
   }
 });
