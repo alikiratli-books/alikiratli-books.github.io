@@ -172,3 +172,18 @@ test('Lernbücher: tek AK Books başlığı; logo solda, "tüm kitaplarım" buto
     assert.match(head[0], /<img src="\/assets\/img\/books\/ak-books-logo\.webp"[\s\S]*<h1>AK Books<\/h1>[\s\S]*href="https:\/\/www\.amazon\.de\/stores\/author\/B0HNXRCQNM\/allbooks"/, f);
   }
 });
+
+test('Impressum/Datenschutz hreflang alternatifi yok; ana sayfada x-default var', () => {
+  for (const f of ['_site/impressum.html', '_site/datenschutz.html']) assert.doesNotMatch(read(f), /hreflang=/, f);
+  assert.match(read('_site/index.html'), /hreflang="x-default" href="https:\/\/alikiratli-books\.github\.io\/"/);
+});
+
+test('og:image her sayfada JPG ve dosya mevcut', () => {
+  const fs = require('node:fs');
+  for (const f of allHtml('_site')) {
+    const m = read(f).match(/<meta property="og:image" content="https:\/\/alikiratli-books\.github\.io([^"]+)">/);
+    assert.ok(m, f);
+    assert.match(m[1], /\.jpg$/, f);
+    assert.ok(fs.existsSync('_site' + m[1]), m[1]);
+  }
+});

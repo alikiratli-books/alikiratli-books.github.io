@@ -11,7 +11,7 @@ eleventyComputed:
   altSuffix: "{{ np.novel.slug }}/"
   title: "{{ np.novel.title | t(np.lang) }}"
   description: "{{ np.novel.blurb | t(np.lang) }}"
-  ogImage: "/assets/img/books/{{ np.novel.covers[np.lang] or np.novel.covers.de }}"
+  ogImage: "/assets/img/og/{{ (np.novel.covers[np.lang] or np.novel.covers.de) | replace('.webp', '.jpg') }}"
 ---
 <section>
   <div class="container">

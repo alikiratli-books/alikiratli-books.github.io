@@ -9,11 +9,14 @@
   <meta name="description" content="{{ description or (i18n.meta.description | t(lang)) }}">
   <meta property="og:title" content="{{ pageTitle }}">
   <meta property="og:description" content="{{ description or (i18n.meta.description | t(lang)) }}">
-  <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/books/letzte-stunde.webp' }}">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/og/og.jpg' }}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  {%- if not noAlternates %}
   {%- for l in site.langs %}
   <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ l | localePath(pageKey) }}{{ sfx }}">
   {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.defaultLang | localePath(pageKey) }}{{ sfx }}">
+  {%- endif %}
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body class="author">
