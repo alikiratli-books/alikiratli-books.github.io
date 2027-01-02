@@ -87,9 +87,9 @@
       "tr": "Ali Kıratlı – Yazar"
     },
     "description": {
-      "de": "Ali Kıratlı schreibt Romane auf Deutsch, Englisch und Türkisch – Krimi, Science-Fiction, historische Romane und Kinderbücher – sowie die Lernbuchreihen mit Ole.",
-      "en": "Ali Kıratlı writes novels in German, English and Turkish – crime, science fiction, historical fiction and children's books – and the Ole learning book series.",
-      "tr": "Ali Kıratlı Almanca, İngilizce ve Türkçe romanlar yazıyor: polisiye, bilimkurgu, tarihî roman ve çocuk kitapları; ayrıca Ole eğitim kitabı serisi."
+      "de": "Ali Kıratlı schreibt auf Türkisch; die Bücher erscheinen auch auf Deutsch und Englisch – Krimi, Science-Fiction, historische Romane und Kinderbücher sowie die Lernbuchreihen mit Ole.",
+      "en": "Ali Kıratlı writes in Turkish; the books are also published in German and English – crime, science fiction, historical fiction and children's books, plus the Ole learning book series.",
+      "tr": "Ali Kıratlı Türkçe yazıyor; kitapları Almanca ve İngilizce de yayımlanıyor: polisiye, bilimkurgu, tarihî roman ve çocuk kitapları; ayrıca Ole eğitim kitabı serisi."
     }
   },
   "home": {
@@ -104,9 +104,9 @@
       "tr": "İki kültür arasında hikâyeler"
     },
     "lead": {
-      "de": "Ich schreibe Romane auf Deutsch, Englisch und Türkisch – vom Krimi über Science-Fiction und historische Liebesromane bis zum Kinderbuch.",
-      "en": "I write novels in German, English and Turkish – from crime and science fiction to historical romance and children’s books.",
-      "tr": "Almanca, İngilizce ve Türkçe romanlar yazıyorum: polisiyeden bilimkurguya, tarihî aşk romanından çocuk kitaplarına kadar."
+      "de": "Ich schreibe auf Türkisch; meine Bücher erscheinen auch auf Deutsch und Englisch – vom Krimi über Science-Fiction und historische Liebesromane bis zum Kinderbuch.",
+      "en": "I write in Turkish; my books are also published in German and English – from crime and science fiction to historical romance and children’s books.",
+      "tr": "Türkçe yazıyorum; kitaplarım Almanca ve İngilizce de yayımlanıyor: polisiyeden bilimkurguya, tarihî aşk romanından çocuk kitaplarına kadar."
     },
     "ctaNovels": {
       "de": "Zu den Romanen",
@@ -233,9 +233,9 @@
     },
     "paragraphs": [
       {
-        "de": "Ich bin in Bursa in der Türkei geboren und lebe seit 2020 in Nordrhein-Westfalen (NRW). Ich schreibe auf Türkisch, Englisch und Deutsch und veröffentliche in allen drei Sprachen.",
-        "en": "I was born in Bursa, Turkey, and have lived in North Rhine-Westphalia (NRW), Germany, since 2020. I write in Turkish, English and German and publish in all three languages.",
-        "tr": "Türkiye’de Bursa’da doğdum, 2020’den beri Almanya’da Kuzey Ren-Vestfalya (NRW) eyaletinde yaşıyorum. Türkçe, İngilizce ve Almanca yazıyor, üç dilde de yayımlıyorum."
+        "de": "Ich bin in Bursa in der Türkei geboren und lebe seit 2020 in Nordrhein-Westfalen (NRW). Ich schreibe auf Türkisch; meine Bücher erscheinen auch auf Deutsch und Englisch.",
+        "en": "I was born in Bursa, Turkey, and have lived in North Rhine-Westphalia (NRW), Germany, since 2020. I write in Turkish; my books are also published in German and English.",
+        "tr": "Türkiye’de Bursa’da doğdum, 2020’den beri Almanya’da Kuzey Ren-Vestfalya (NRW) eyaletinde yaşıyorum. Türkçe yazıyorum; kitaplarım Almanca ve İngilizce de yayımlanıyor."
       },
       {
         "de": "Meine Bücher reichen vom Kriminalroman und Thriller über Science-Fiction und historische Romane bis zum Kinderbuch. Oft verbinden sie reale Schauplätze aus dem Ruhrgebiet und dem Bergischen Land mit den Geschichten von Menschen, die zwischen zwei Kulturen leben.",
@@ -276,9 +276,9 @@
       "tr": "Kısa biyografi"
     },
     "shortBio": {
-      "de": "Ali Kıratlı, geboren in Bursa (Türkei), lebt in NRW und schreibt Romane und Kinderbücher auf Deutsch, Englisch und Türkisch.",
-      "en": "Ali Kıratlı, born in Bursa, Turkey, lives in North Rhine-Westphalia and writes novels and children’s books in German, English and Turkish.",
-      "tr": "Bursa doğumlu Ali Kıratlı, Almanya’nın Kuzey Ren-Vestfalya eyaletinde yaşıyor; Almanca, İngilizce ve Türkçe roman ve çocuk kitapları yazıyor."
+      "de": "Ali Kıratlı, geboren in Bursa (Türkei), lebt in NRW und schreibt Romane und Kinderbücher auf Türkisch. Die Bücher erscheinen auch auf Deutsch und Englisch.",
+      "en": "Ali Kıratlı, born in Bursa, Turkey, lives in North Rhine-Westphalia and writes novels and children’s books in Turkish. The books are also published in German and English.",
+      "tr": "Bursa doğumlu Ali Kıratlı, Almanya’nın Kuzey Ren-Vestfalya eyaletinde yaşıyor; Türkçe roman ve çocuk kitapları yazıyor. Kitapları Almanca ve İngilizce de yayımlanıyor."
     },
     "longBioHeading": {
       "de": "Biografie",
